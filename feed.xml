@@ -1,0 +1,194 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+ <channel>
+  <title>CAUDINOTICIAS en audio</title>
+  <link>https://pendexslayer29-droid.github.io/caudinoticias-audio/</link>
+  <atom:link href="https://pendexslayer29-droid.github.io/caudinoticias-audio/feed.xml" rel="self" type="application/rss+xml"/>
+  <language>es-pe</language>
+  <description>Boletín diario de noticias de fuentes abiertas: corrupción, seguridad y coyuntura nacional, para escuchar. SIMFA · Uso referencial.</description>
+  <itunes:author>SIMFA – Jorge Luis Jiménez Aguilar</itunes:author>
+  <itunes:image href="https://pendexslayer29-droid.github.io/caudinoticias-audio/portada.jpg"/>
+  <itunes:category text="News"><itunes:category text="Daily News"/></itunes:category>
+  <itunes:explicit>false</itunes:explicit>
+  <itunes:type>episodic</itunes:type>
+  <item>
+   <title>CAUDINOTICIAS – Sábado 12 de diciembre</title>
+   <description>0:00 Presentación
+0:25 JNJ destituye por unanimidad al exfiscal del Equipo Especial Lava Jato Henry Amenábar Almonte, señalado de pedir y recibir dinero de un investigado
+1:16 Pillco Marca: Contraloría halla presunto perjuicio de S/ 1 063 302 en obra del parque y nueva sede municipal; seis funcionarios comprendidos
+2:16 Callao: Contraloría alerta riesgo de infecciones en el hospital Daniel Alcides Carrión por falta de agua en Neonatología y UCI Neonatal
+3:08 Comas: mototaxista muere a balazos y pasajera de 59 años queda herida en ataque a paradero; presunta banda «Los Delirios del Norte» deja nota extorsiva
+4:06 Carabayllo: disparan más de diez veces contra vivienda de director de orquesta de mariachis al que presuntos extorsionadores exigen S/ 40 mil
+4:57 San Juan de Miraflores: Grupo Terna detiene a alias «La Patrona» y comisa 4650 envoltorios de PBC y un kilo y medio de droga
+5:43 Cercado de Lima: Grupo Terna halla más de 100 celulares de presunta procedencia ilícita en tienda de ropa de la avenida Grau y detiene a cuatro personas
+6:31 Callao: adolescente resulta herido tras ser atacado a balazos en la avenida Jorge Chávez
+7:13 Puno: condenan a dos hombres por lavado de activos por ocultar 1,522 kg de oro presuntamente procedente de minería ilegal en Secocha
+8:06 Barranca: hallan sin vida a una mujer frente a un restaurante de la playa Chorrillos; tres personas son detenidas
+8:50 Paro minero: bloqueo del puente Ocoña cumple cuatro días y manifestantes advierten que podrían seguir hasta Navidad
+9:39 Premier Galarreta confirma dos fallecidos durante el paro minero y afirma que no permitirá bloqueos indefinidos
+10:18 Pleno del Senado debate hoy desde las 10:00 la Ley MAPE que cierra el Reinfo
+11:01 El dólar
+11:10 Cortes programados de luz y agua
+11:44 Hoy se conmemora · Un día como hoy
+12:00 Despedida</description>
+   <enclosure url="https://pendexslayer29-droid.github.io/caudinoticias-audio/audio/2026-12-12.mp3" length="5963949" type="audio/mpeg"/>
+   <guid isPermaLink="false">caudinoticias-2026-12-12</guid>
+   <pubDate>Sat, 12 Dec 2026 08:30:00 -0500</pubDate>
+   <itunes:duration>745</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>CAUDINOTICIAS – Viernes 11 de diciembre</title>
+   <description>0:00 Presentación
+0:25 Fiscalía pide 18 meses de prisión preventiva contra Andrés Hurtado por presunto lavado de activos agravado
+1:12 Piura: gobernador Luis Neyra es cuestionado en el Congreso por al menos 17 advertencias de la Contraloría y el uso de fondos de reconstrucción
+1:55 Ventanilla: matan a balazos a chofer de combi de la empresa Liventur, presuntamente extorsionada por «Los Pirañas»
+2:45 Carabayllo: Dirandro comisa unos 543 kilos de marihuana y 10 kilos de cocaína en un camión procedente de Áncash
+3:31 Pisco: PNP y Digimin capturan a tres presuntos integrantes de «Los Intocables de Pisco», presunta facción del Tren de Aragua
+4:19 Trujillo: dictan nueve meses de prisión preventiva contra suboficial PNP investigado por presunta extorsión agravada a un restaurante
+5:09 Pataz: trasladan a Trujillo a dos sospechosos del ataque contra campamento y torre de alta tensión de Poderosa
+5:58 Ayacucho: detienen a suboficial calabocero tras hallazgo de docente sin vida en celda de la Divincri; seis agentes son trasladados
+6:44 Ministro Astudillo: reforma de la PNP incluirá cambios a las leyes de Régimen Disciplinario, Ascensos y Situación Policial
+7:36 Contraloría da por terminada la designación de jefes de OCI en 20 entidades, entre ellas la DINI, Sucamec e Indeci (R.C. N.° 601-2026-CG)
+8:27 Fiscalía de la Nación concentra en el fiscal provincial de delitos tributarios las denuncias contra servidores públicos por fiscalización tributaria (Res. N.° 3822-2026-MP-FN)
+9:36 Ley MAPE: Comisión de Defensa del Senado aprueba dictamen que cierra el Reinfo el 31 de diciembre de 2026 y fija adecuación hasta fines de 2027
+10:29 Paro minero: fallece pasajera que era trasladada de emergencia en medio de un bloqueo en Quiruvilca, La Libertad
+11:15 Senamhi: lluvias de hasta 100 mm diarios en Piura y Lambayeque; estación Alamor registra 143 mm y Cenepred cifra en 826.709 las personas en riesgo muy alto
+12:16 Cortes programados de luz y agua
+14:10 Despedida</description>
+   <enclosure url="https://pendexslayer29-droid.github.io/caudinoticias-audio/audio/2026-12-11.mp3" length="6995181" type="audio/mpeg"/>
+   <guid isPermaLink="false">caudinoticias-2026-12-11</guid>
+   <pubDate>Fri, 11 Dec 2026 08:30:00 -0500</pubDate>
+   <itunes:duration>874</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>CAUDINOTICIAS – Jueves 10 de diciembre</title>
+   <description>0:00 Presentación
+0:23 Caso Susana Villarán: Procuraduría General del Estado retira al procurador ad hoc Lava Jato en pleno juicio oral y encarga la defensa a la Municipalidad de Lima
+1:28 Diputada Catherin Palomino: difunden audio de trabajadora de su despacho en el que reclama gastos a un exasesor que la acusa de pedirle dinero
+2:15 Pataz: ataque con explosivos y disparos deja nueve heridos y derriba una torre de alta tensión de Poderosa
+3:06 Oxapampa: dictan nueve meses de prisión preventiva contra el presunto autor intelectual de la muerte de un operador turístico
+3:57 Aeropuerto Jorge Chávez: PNP comisa 10 kilos de cocaína ocultos en potes de cúrcuma y chocolate con destino a Tokio
+4:40 San Martín de Porres: presuntos barristas sustraen unos S/ 1200 de un grifo tras el partido Universitario-Alianza
+5:22 San Miguel: sustraen consolas y videojuegos valorizados en más de S/ 80 000 de una tienda de la avenida Lima
+6:07 Ayacucho: docente detenido es hallado sin vida en un calabozo de la Depincri; Inspectoría PNP inicia acciones disciplinarias
+6:53 Pleno de Diputados aprueba por unanimidad régimen de integridad para el ingreso a las escuelas de la PNP
+7:46 Paro minero por el Reinfo se extiende a Ica y La Libertad; en Ica, unos 80 agentes de la Dinoes resguardan la Panamericana Sur
+8:39 Ley MAPE: Comisión de Defensa del Senado debate hoy el cierre del Reinfo mientras mineros protestan en Lima
+9:27 El Niño: Cámara de Diputados cita para hoy al gobernador regional de Piura por la baja ejecución de recursos de prevención
+10:28 Senamhi extiende hasta el lunes 14 la alerta roja por aumento de temperatura nocturna en la costa y parte de la sierra
+11:18 Cortes programados de luz y agua
+11:59 Hoy se conmemora · Un día como hoy
+12:12 Despedida</description>
+   <enclosure url="https://pendexslayer29-droid.github.io/caudinoticias-audio/audio/2026-12-10.mp3" length="6055341" type="audio/mpeg"/>
+   <guid isPermaLink="false">caudinoticias-2026-12-10</guid>
+   <pubDate>Thu, 10 Dec 2026 08:30:00 -0500</pubDate>
+   <itunes:duration>756</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>CAUDINOTICIAS – Miércoles 9 de diciembre</title>
+   <description>0:00 Presentación
+0:23 Pedro Castillo apela ante la Sala Penal Permanente de la Corte Suprema para anular su proceso por presunta organización criminal en los casos «Puente Tarata»
+1:37 San Pedro de Lloc: enfermera muere tras disparo contra local de transportes; investigan presunta nota con amenazas extorsivas
+2:29 San Juan de Miraflores: mujer de 35 años muere tras ser atacada a balazos a pocos metros de su casa
+3:18 Ventanilla: presunto sicario dispara contra hombre de 33 años cerca de una losa deportiva y huye en moto
+4:06 Barrios Altos: sujeto en moto dispara contra dos hombres en la plazuela Las Carrozas; ambos quedan heridos
+4:50 Las Malvinas: Grupo Terna recupera 215 celulares robados y detiene a cuatro personas por presunta receptación agravada
+5:35 Huacho: hombre denunciado por presuntamente agredir sexualmente a su nieta apunta con una escopeta a un policía y resulta herido al ser intervenido
+6:34 Chorrillos: mujer embarazada pierde a su bebé tras recibir un disparo durante un enfrentamiento de presuntos barristas
+7:20 Ascenso a general PNP: 313 coroneles de armas compiten por 19 vacantes; la Junta Selectora está en su etapa final
+8:19 Mininter prepublica el proyecto de reglamento de la Central Única de emergencias 911 y recibe comentarios por 15 días (R.M. N.° 1818-2026-IN)
+9:21 Minem exceptúa hasta el 2 de enero de la obligación de mantener existencias mínimas de gasolinas y diésel para evitar desabastecimiento (R.D. N.° 204-2026-MINEM/DGH)
+10:18 MEF transfiere S/ 1 504 953 a varias entidades, entre ellas el Mininter, para el ascenso de profesionales y técnicos de salud (D.S. N.° 287-2026-EF)
+11:18 Reinfo: Confemin inicia paro indefinido; mineros bloquean una carretera en Ayacucho y se concentran en el puente Ocoña, en Arequipa
+12:19 Diputado Christian Aranda pide al Mininter protección policial reforzada para senadores ante la protesta de mineros por el Reinfo
+13:01 Senamhi alerta lluvias intensas con granizo y descargas eléctricas en la costa norte y la sierra del 9 al 11 de diciembre
+13:42 El dólar
+14:01 Cortes programados de luz y agua
+14:15 Hoy se conmemora · Un día como hoy
+14:32 Despedida</description>
+   <enclosure url="https://pendexslayer29-droid.github.io/caudinoticias-audio/audio/2026-12-09.mp3" length="7186413" type="audio/mpeg"/>
+   <guid isPermaLink="false">caudinoticias-2026-12-09</guid>
+   <pubDate>Wed, 09 Dec 2026 08:30:00 -0500</pubDate>
+   <itunes:duration>898</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>CAUDINOTICIAS – Martes 8 de diciembre</title>
+   <description>0:00 Presentación
+0:24 Jefe del Cevraem afirma que helicóptero del Ejército incluido en un overhaul de US$ 20,3 millones falló en rescate en el Vraem; informe para el control no acredita su aeronavegabilidad
+1:49 Independencia: hombre muere tras ser atacado a balazos dentro de una tienda de repuestos automotrices
+2:30 San Luis: disparan contra mototaxista de 26 años cuando caminaba con su esposa y su hija
+3:09 Villa El Salvador: dejan paquete que simulaba un explosivo con amenazas en el colegio Mi Dulce Jesús
+3:48 Huanchaco: PNP detiene a alias «Chispa», vinculado a un doble homicidio en La Esperanza y a un feminicidio en Trujillo
+4:33 Loreto: presunto cabecilla del Comando Vermelho en la triple frontera usaría un DNI peruano falso
+5:12 Mininter anuncia destrabe de tres escuelas de la PNP por S/ 116 millones y compra de 1600 patrulleros
+5:56 Cercado de Lima: efectivo policial atropella a adulto mayor de 72 años, que murió en el hospital Loayza
+6:38 MEF transfiere S/ 114 352 071 al Ministerio de Defensa para que unidades del Ejército refuercen la seguridad externa de penales en emergencia (D.S. N.° 288-2026-EF)
+7:46 Decreto Legislativo N.° 1752 modifica la Ley de la Carrera Especial Pública Penitenciaria para reforzar la meritocracia y el régimen disciplinario del INPE
+8:36 Indeci podrá entregar directamente ayuda humanitaria en los primeros 15 días tras una emergencia o desastre (D. Leg. N.° 1753)
+9:31 Mindef prorroga 120 días el licenciamiento de la Clase enero 2025 del Servicio Militar Acuartelado en el Ejército (D.S. N.° 007-2026-DE)
+10:20 Reinfo: presidente del Senado, Miguel Torres, evalúa tres opciones para votar la ley que lo cierra
+11:10 Segunda elección regional: Tumbes y Moquegua se definen por 121 y 220 votos, y Piura espera unas 47 actas en el JEE
+11:58 Hoy se conmemora · Un día como hoy
+12:15 Despedida</description>
+   <enclosure url="https://pendexslayer29-droid.github.io/caudinoticias-audio/audio/2026-12-08.mp3" length="6072429" type="audio/mpeg"/>
+   <guid isPermaLink="false">caudinoticias-2026-12-08</guid>
+   <pubDate>Tue, 08 Dec 2026 08:30:00 -0500</pubDate>
+   <itunes:duration>759</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>CAUDINOTICIAS – Lunes 7 de diciembre</title>
+   <description>0:00 Presentación
+0:28 Panorama: Fiscalía vincula a trabajadores del despacho del diputado César Eusebio Padilla con presuntas organizaciones criminales
+1:22 Cuarto Poder cuestiona contratos directos de Cancillería por más de S/ 5,28 millones para las misas del papa en Lima y Cusco
+2:17 Cuarto Poder: obra de drenaje pluvial de S/ 113 millones del Gobierno Regional de Piura sigue inconclusa
+3:12 San Martín de Porres: detienen a agente del INPE señalado como presunto enlace de una red de narcotráfico
+3:55 Oxapampa: pobladores atacan e incendian parte de la comisaría donde estaban detenidos por el crimen de un operador turístico; un fallecido y nueve heridos
+4:53 Guadalupe: Depincri Pacasmayo captura a dos presuntos integrantes de «Los socios del mal» por la muerte a balazos de un adolescente
+5:39 SBS aprueba norma de prevención del lavado de activos para quienes comercializan insumos químicos usables en minería ilegal (Res. SBS N.° 02893-2026)
+6:42 Segunda elección regional: JNE reporta 99,67 % de mesas instaladas y pide esperar los resultados con serenidad
+7:23 Piura: conteo de la ONPE muestra una diferencia estrecha entre Reynaldo Hilbck (APP) y Roddy La Torre (Podemos Perú)
+8:12 Cajamarca: Edison Carrasco (Somos Perú) obtiene 63 % con el 98 % de actas contabilizadas
+9:03 Nuevo Chimbote: PNP detiene a elector que presuntamente fotografió su cédula de votación
+9:41 Piura: Fiscalía investiga video de un soldado con bolsas de una organización política en un local de votación; Ejército da su versión
+10:23 Confemin convoca movilización nacional para el martes 8 de diciembre contra el dictamen que cierra el Reinfo
+11:00 El dólar
+11:21 Hoy se conmemora · Un día como hoy
+11:34 Despedida</description>
+   <enclosure url="https://pendexslayer29-droid.github.io/caudinoticias-audio/audio/2026-12-07.mp3" length="5751021" type="audio/mpeg"/>
+   <guid isPermaLink="false">caudinoticias-2026-12-07</guid>
+   <pubDate>Mon, 07 Dec 2026 08:30:00 -0500</pubDate>
+   <itunes:duration>718</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>CAUDINOTICIAS – Domingo 6 de diciembre (edición dominical)</title>
+   <description>0:00 Presentación
+0:27 Independencia: PNP rescata a 88 mujeres, presuntas víctimas de trata, en el local nocturno «La Miel»
+1:23 San Martín de Porres: capturan a presunto implicado en la muerte a balazos del suboficial PNP Milser Aguilar Ruiz
+2:14 Oxapampa: detienen a presunto autor intelectual y a dos adolescentes por la muerte a balazos de un operador turístico
+2:58 Segunda Elección Regional: presidente del JNE inicia la jornada en 15 regiones y pide respetar la institucionalidad electoral
+3:46 Caso Pedro Mo: Fiscalía pide 18 meses de prisión preventiva por presunta afiliación a organización terrorista
+4:40 Lo más saltante de la semana
+5:55 Gaia publica su mayor mapa de la Vía Láctea: 23 nuevos agujeros negros
+6:42 Compras navideñas: tres consejos para evitar fraudes digitales
+7:26 EsSalud: seis consejos para usar ventiladores y aire acondicionado sin afectar los pulmones
+8:06 Obras de gas natural hallan dos entierros de la cultura Chancay en Puente Piedra
+8:46 Museos Abiertos: hoy ingreso gratis a más de 50 museos en su última edición del año
+9:22 ¿Sabías que…?
+9:39 El dólar en la semana
+9:59 Cortes programados de luz y agua
+10:12 Hoy se conmemora · Un día como hoy
+10:26 Despedida</description>
+   <enclosure url="https://pendexslayer29-droid.github.io/caudinoticias-audio/audio/2026-12-06.mp3" length="5208237" type="audio/mpeg"/>
+   <guid isPermaLink="false">caudinoticias-2026-12-06</guid>
+   <pubDate>Sun, 06 Dec 2026 08:30:00 -0500</pubDate>
+   <itunes:duration>650</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+ </channel>
+</rss>
