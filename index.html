@@ -1,0 +1,268 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>CAUDINOTICIAS en audio</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap">
+<style>
+html,body{margin:0}
+[hidden]{display:none!important}
+/* Una columna: franja de reproducción fija arriba (un toque para escuchar) y la lista de noticias con su minuto debajo. */
+:root{
+  --bg:#F3F6F2; --card:#FFFFFF; --fg:#1C2A23; --muted:#5D6B63; --line:#DCE5DE;
+  --verde:#143D2F; --verde2:#1E5A45; --oro:#C99A1A; --menta:#E3EFE6; --activo:#FFF6DA; --sobre-verde:#FFFFFF;
+  --f-display:"Poppins", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --f-body:"Poppins", system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#0E1814; --card:#15221C; --fg:#E5EEE8; --muted:#9DB0A5; --line:#24352C;
+  --verde:#8CC9A2; --verde2:#6FB58A; --oro:#F0C14E; --menta:#1B2E25; --activo:#2B2A1A; --sobre-verde:#0E1814; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#0E1814; --card:#15221C; --fg:#E5EEE8; --muted:#9DB0A5; --line:#24352C;
+  --verde:#8CC9A2; --verde2:#6FB58A; --oro:#F0C14E; --menta:#1B2E25; --activo:#2B2A1A; --sobre-verde:#0E1814; color-scheme:dark}
+
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--fg);font-family:var(--f-body);line-height:1.5;font-size:16px;
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:12px 32px}
+main{max-width:600px;margin:0 auto;display:grid;gap:14px}
+header{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.marca{font-family:var(--f-display);font-weight:700;font-size:1.3rem;color:var(--verde)}
+.marca span{color:var(--oro)}
+.marca small{font-weight:500;font-size:.85rem;color:var(--muted)}
+.fecha{font-size:.85rem;font-weight:500;color:var(--muted);background:var(--menta);padding:4px 12px;border-radius:999px}
+
+.player{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 16px;display:grid;gap:10px;
+  position:sticky;top:max(8px,env(safe-area-inset-top,0px));z-index:5}
+.fila{display:flex;align-items:center;gap:14px}
+.info{min-width:0;flex:1}
+.seccion{font-size:.7rem;font-weight:600;letter-spacing:.07em;text-transform:uppercase;color:var(--verde2)}
+.titulo{font-family:var(--f-display);font-weight:600;font-size:1.02rem;line-height:1.3;margin:0;
+  display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+button{font:inherit;cursor:pointer;border:0;background:none;color:inherit}
+button:focus-visible{outline:3px solid var(--oro);outline-offset:3px}
+.play{width:60px;height:60px;flex:none;border-radius:50%;background:var(--verde);color:var(--sobre-verde);display:grid;place-items:center}
+.play svg{width:28px;height:28px}
+.ctrl{display:flex;gap:8px;flex:none}
+.redondo{width:42px;height:42px;border-radius:50%;background:var(--menta);color:var(--verde);display:grid;place-items:center}
+.redondo svg{width:20px;height:20px}
+svg{fill:currentColor}
+.barra{height:8px;background:var(--menta);border-radius:999px;overflow:hidden;cursor:pointer;touch-action:none}
+.barra i{display:block;height:100%;width:0;background:var(--oro);border-radius:999px}
+.tiempos{font-size:.78rem;color:var(--muted);font-variant-numeric:tabular-nums;display:flex;justify-content:space-between}
+
+h2{font-size:.85rem;font-weight:600;color:var(--muted);margin:4px 0 0;letter-spacing:.05em;text-transform:uppercase}
+ol{list-style:none;margin:0;padding:0;background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+li + li{border-top:1px solid var(--line)}
+li button{width:100%;text-align:left;display:grid;grid-template-columns:3.2em 1fr;gap:12px;padding:14px 16px;align-items:start}
+li .m{font-size:.85rem;font-weight:600;color:var(--muted);font-variant-numeric:tabular-nums;padding-top:2px}
+li .t{min-width:0;font-size:1.02rem;line-height:1.4}
+li .s{display:block;font-size:.7rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--verde2);margin-bottom:2px}
+li[aria-current="true"] button{background:var(--activo)}
+li[aria-current="true"] .m{color:var(--oro)}
+.dias{display:flex;gap:6px;overflow-x:auto;padding-bottom:2px}
+.dias a{flex:none;font-size:.78rem;font-weight:500;padding:5px 11px;border-radius:999px;border:1px solid var(--line);color:var(--muted);text-decoration:none;white-space:nowrap}
+.dias a[aria-current="true"]{background:var(--verde);border-color:var(--verde);color:var(--sobre-verde)}
+.abrir{display:flex;align-items:center;gap:6px;background:var(--activo);border:1px solid var(--oro);border-radius:10px;padding:5px 8px}
+.abrir p{margin:0;flex:1;min-width:0;font-size:.74rem;line-height:1.2}
+.abrir a{font-size:.7rem;font-weight:600;padding:4px 9px;border-radius:999px;background:var(--verde);color:var(--sobre-verde);text-decoration:none;white-space:nowrap}
+.pie{font-size:.75rem;color:var(--muted);text-align:center;margin:0}
+.retomar{display:flex;align-items:center;gap:10px;flex-wrap:wrap;background:var(--activo);border-radius:12px;padding:10px 12px}
+.retomar p{margin:0;flex:1;min-width:10em;font-size:.92rem;font-weight:600}
+.retomar button{font-size:.85rem;font-weight:600;padding:8px 14px;border-radius:999px}
+.retomar .si{background:var(--verde);color:var(--sobre-verde)}
+.retomar .no{border:1px solid var(--line);color:var(--muted)}
+</style>
+<link rel="icon" href="portada.jpg">
+<link rel="alternate" type="application/rss+xml" title="CAUDINOTICIAS en audio" href="feed.xml">
+<meta property="og:title" content="CAUDINOTICIAS en audio">
+<meta property="og:image" content="portada.jpg">
+
+
+</head>
+<body>
+<main>
+  <header>
+    <div class="marca">CAUDI<span>NOTICIAS</span> <small>en audio</small></div>
+    <div class="fecha" id="fecha"></div>
+  </header>
+
+  <div class="abrir" id="abrir" hidden>
+    <p><b>¿Pantalla apagada?</b> Ábrelo en Chrome</p>
+    <a id="abrirChrome" href="#" target="_blank" rel="noopener">Abrir</a>
+    <a id="copiar" href="#" style="background:var(--menta);color:var(--verde)">Copiar enlace</a>
+  </div>
+  <section class="player" aria-label="Reproductor">
+    <div class="fila">
+      <button class="play" id="play" aria-label="Escuchar"><svg viewBox="0 0 24 24" id="ico"><path d="M8 5v14l11-7z"/></svg></button>
+      <div class="info">
+        <div class="seccion" id="sec">Toca para escuchar</div>
+        <p class="titulo" id="tit"></p>
+      </div>
+      <div class="ctrl">
+        <button class="redondo" id="ant" aria-label="Noticia anterior"><svg viewBox="0 0 24 24"><path d="M6 6h2v12H6zM9.5 12 18 18V6z"/></svg></button>
+        <button class="redondo" id="sig" aria-label="Noticia siguiente"><svg viewBox="0 0 24 24"><path d="M16 6h2v12h-2zM6 18l8.5-6L6 6z"/></svg></button>
+      </div>
+    </div>
+    <div class="barra" id="barra" aria-label="Avance"><i id="avance"></i></div>
+    <div class="tiempos"><span id="t1">0:00</span><span id="t2"></span></div>
+    <div class="retomar" id="retomar" hidden>
+      <p id="retomarTxt"></p>
+      <button class="si" id="seguir">Continuar</button>
+      <button class="no" id="inicio">Empezar de nuevo</button>
+    </div>
+  </section>
+
+  <h2>En esta edición</h2>
+  <ol id="lista"></ol>
+  <h2>Ediciones anteriores</h2>
+  <nav class="dias" id="dias" aria-label="Ediciones"></nav>
+  <p class="pie">SIMFA – Sistema de Monitoreo de Fuentes Abiertas<br>Desarrollado por Jorge Luis Jiménez Aguilar con asistencia de IA<br>Uso referencial: verificar en la fuente.</p>
+</main>
+<audio id="audio" preload="metadata"></audio>
+
+<script>
+const D = {"dias": {"2026-12-13": {"fecha": "Domingo 13 de diciembre de 2026", "corta": "Dom 13 dic", "audio": "audio/2026-12-13.mp3?v=1797166439", "duracion": 688.9, "capitulos": [{"inicio": 0.0, "sec": "Inicio", "titulo": "Presentación"}, {"inicio": 25.18, "sec": "Lo último del fin de semana", "titulo": "Ferreñafe: Contraloría identifica presunto perjuicio de S/472 mil 234 por aumento de dietas de regidores; alcaldesa electa entre los comprendidos"}, {"inicio": 95.63, "sec": "Lo último del fin de semana", "titulo": "Poder Judicial dicta 18 meses de prisión preventiva contra David Tapullima y rechaza el pedido contra el rapero Pedro Mo, investigados por presunta afiliación a organización terrorista"}, {"inicio": 167.15, "sec": "Lo último del fin de semana", "titulo": "San Martín de Porres: taxista de 24 años y su pasajero mueren tras ser atacados a balazos cerca del óvalo Canta Callao; PNP halla más de 30 casquillos"}, {"inicio": 217.36, "sec": "Lo último del fin de semana", "titulo": "Callao: cuatro heridos, entre ellos una adolescente de 14 años, deja ataque a balazos a una cuadra de la comisaría Ciudadela Chalaca"}, {"inicio": 261.83, "sec": "Lo último del fin de semana", "titulo": "Ventanilla: sujeto dispara al aire dentro del mercado Unificados de Pachacútec y deja nota extorsiva firmada por «Gamora»"}, {"inicio": 304.71, "sec": "Lo último del fin de semana", "titulo": "Callao: Migraciones impide el ingreso de ecuatoriano investigado en su país por presunto homicidio y extorsión"}, {"inicio": 352.08, "sec": "La semana", "titulo": "Lo más saltante de la semana"}, {"inicio": 430.29, "sec": "Ciencia y espacio", "titulo": "La misión Gaia revela miles de posibles planetas fuera del sistema solar"}, {"inicio": 477.01, "sec": "Tecnología y seguridad", "titulo": "Alertan por robo de cuentas de WhatsApp con supuestos stickers con sonido"}, {"inicio": 534.03, "sec": "El Perú que sorprende", "titulo": "Perú duplica sus medallas de oro en los Juegos Sudamericanos Escolares"}, {"inicio": 569.74, "sec": "Para hoy domingo", "titulo": "Último día de la feria navideña de Villa Rica en el Cercado de Lima"}, {"inicio": 608.23, "sec": "Amenidades", "titulo": "¿Sabías que…?"}, {"inicio": 623.34, "sec": "Indicadores", "titulo": "El dólar en la semana"}, {"inicio": 642.91, "sec": "Servicios", "titulo": "Cortes programados de luz y agua"}, {"inicio": 659.07, "sec": "Efemérides", "titulo": "Hoy se conmemora · Un día como hoy"}, {"inicio": 664.95, "sec": "Cierre", "titulo": "Despedida"}], "tipo": "dominical", "bytes": 5512173}, "2026-12-14": {"fecha": "Lunes 14 de diciembre de 2026", "corta": "Lun 14 dic", "audio": "audio/2026-12-14.mp3?v=1797252921", "duracion": 793.0, "capitulos": [{"inicio": 0.0, "sec": "Inicio", "titulo": "Presentación"}, {"inicio": 27.73, "sec": "Corrupción de funcionarios", "titulo": "Cuarto Poder: empresa de Yrma Guerrero obtuvo sin concurso obras del Gobierno Regional de Piura por cerca de 94 millones de soles pese a sanciones"}, {"inicio": 93.74, "sec": "Corrupción de funcionarios", "titulo": "Cuarto Poder: 185 autoridades regionales y municipales electas tienen condenas penales, entre ellas por delitos contra la administración pública"}, {"inicio": 143.0, "sec": "Corrupción de funcionarios", "titulo": "Panorama: denuncian ante la Fiscalía al diputado Adrián Alvarón por presunto mal manejo de S/ 1,4 millones del Colegio de Ingenieros de Áncash"}, {"inicio": 195.59, "sec": "Corrupción de funcionarios", "titulo": "Punto Final: asesor de imagen de la presidenta Keiko Fujimori trabajó casi tres meses en Palacio sin contrato y luego recibió una orden de servicios de S/ 14 000"}, {"inicio": 243.2, "sec": "Corrupción de funcionarios", "titulo": "Nombran jefe del Comando Conjunto al general Oswaldo Calle Talledo, investigado por el contrato de US$ 20,3 millones para reparar helicópteros"}, {"inicio": 295.17, "sec": "Criminalidad y operativos policiales", "titulo": "Ancón: PNP captura a once presuntos integrantes de la presunta banda «Los Temibles del Norte»; incautan un revólver y aíslan un artefacto explosivo"}, {"inicio": 345.36, "sec": "Criminalidad y operativos policiales", "titulo": "Los Olivos: ataque a balazos contra un grupo de presuntos barristas deja cinco heridos; reportan un detenido"}, {"inicio": 393.99, "sec": "Criminalidad y operativos policiales", "titulo": "Pataz: Comando Unificado detiene a ocho personas por presunto robo agravado en el centro poblado Zarumilla e incauta 61 sacos de mineral aurífero"}, {"inicio": 437.55, "sec": "Criminalidad y operativos policiales", "titulo": "Ate: sujeto con casco ingresa al patio de la empresa «La 60» y dispara contra los buses; tres unidades resultan impactadas"}, {"inicio": 484.29, "sec": "Criminalidad y operativos policiales", "titulo": "Ate: PNP captura a Francisco Baca Pérez, con notificación roja de Interpol por presunto abuso sexual de una menor en Argentina"}, {"inicio": 526.06, "sec": "Criminalidad y operativos policiales", "titulo": "Minería ilegal en el río Pachitea: Marina pide declarar en emergencia Puerto Inca y Curimaná"}, {"inicio": 573.18, "sec": "Normativa con incidencia policial", "titulo": "Minsa declara emergencia sanitaria nacional por 90 días ante El Niño 2026-2027; la Sanidad de la PNP integra la ejecución del plan (D.S. N.° 021-2026-SA)"}, {"inicio": 638.86, "sec": "Normativa con incidencia policial", "titulo": "Sunat refuerza el control de las exportaciones de oro: exige declarar metales finos y la planta de fundición o refinación (R.S. N.° 000235-2026/SUNAT)"}, {"inicio": 699.16, "sec": "Normativa con incidencia policial", "titulo": "Decreto de Urgencia N.° 023-2026 otorga bono único de S/ 200 a conductores de mototaxis de Loreto, Ucayali y Madre de Dios"}, {"inicio": 740.92, "sec": "Indicadores", "titulo": "El dólar"}, {"inicio": 761.32, "sec": "Efemérides", "titulo": "Hoy se conmemora · Un día como hoy"}, {"inicio": 767.66, "sec": "Cierre", "titulo": "Despedida"}], "tipo": "diaria", "bytes": 6344877}, "2026-12-15": {"fecha": "Martes 15 de diciembre de 2026", "corta": "Mar 15 dic", "audio": "audio/2026-12-15.mp3?v=1797339379", "duracion": 915.9, "capitulos": [{"inicio": 0.0, "sec": "Inicio", "titulo": "Presentación"}, {"inicio": 26.08, "sec": "Corrupción de funcionarios", "titulo": "Tacna: Fiscalía Anticorrupción ordena conducción compulsiva del gerente municipal de Ilabaya en el caso «Ventiladores y Monitores»"}, {"inicio": 85.04, "sec": "Corrupción de funcionarios", "titulo": "Caso del suero de Alkofarma: denuncian ante la Fiscalía a seis funcionarios y a la jefa de Senares por compra con 12 lotes observados"}, {"inicio": 133.86, "sec": "Corrupción de funcionarios", "titulo": "Andrés Hurtado habría pedido a su asistente no hablar ante la Fiscalía sobre sus cuentas, según investigación fiscal difundida por Panorama"}, {"inicio": 184.58, "sec": "Criminalidad y operativos policiales", "titulo": "San Juan de Miraflores: chofer de combi de la empresa Simón Bolívar es baleado en la Panamericana Sur y conduce herido hasta Surco"}, {"inicio": 245.63, "sec": "Criminalidad y operativos policiales", "titulo": "La Perla: disparan entre seis y diez veces contra pollería Crisolito y tres adultas mayores resultan heridas"}, {"inicio": 302.55, "sec": "Criminalidad y operativos policiales", "titulo": "Interpol Lima: extraditan desde Argentina a alias «Loco Joe», presunto cabecilla de «Los Chimbotanos»"}, {"inicio": 366.29, "sec": "Criminalidad y operativos policiales", "titulo": "Callao y Cajamarca: intervienen siete estaciones de telecomunicación ilegales cerca de los penales Sarita Colonia y Huacariz"}, {"inicio": 423.01, "sec": "Sector Interior e institucional", "titulo": "Gobierno cambia a los jefes policiales de Ayacucho y Junín tras la muerte de dos detenidos en dependencias policiales"}, {"inicio": 474.93, "sec": "Carrera policial y bienestar", "titulo": "Peralta, Vela y Valer ocupan las tres vacantes a teniente general PNP, según el cuadro de mérito publicado en El Peruano (R.S. N.° 298-2026-IN)"}, {"inicio": 540.43, "sec": "Carrera policial y bienestar", "titulo": "Los 21 coroneles que ocupan las vacantes a general PNP, según el cuadro de mérito publicado en El Peruano (R.S. N.° 299-2026-IN)"}, {"inicio": 624.3, "sec": "Carrera policial y bienestar", "titulo": "Vacantes a general PNP: promociones 1994 a 1997 y médicos, según la resolución publicada en El Peruano"}, {"inicio": 696.55, "sec": "Normativa con incidencia policial", "titulo": "Decreto Legislativo N.° 1757 permite al fiscal pedir registros de llamadas e IMEI a las operadoras sin autorización judicial previa en casos de extorsión, sicariato y secuestro"}, {"inicio": 774.54, "sec": "Normativa con incidencia policial", "titulo": "Decreto Legislativo N.° 1756 endurece el Código de Responsabilidad Penal de Adolescentes y crea un programa de intervención reforzada para infracciones graves"}, {"inicio": 832.56, "sec": "Orden interno y coyuntura política", "titulo": "Ley MAPE: Minem anuncia que la ley que cierra el Reinfo se publicará \"muy pronto\" tras su aprobación en el Senado; mineros liberan vías en Ica, Arequipa y Lima"}, {"inicio": 890.57, "sec": "Cierre", "titulo": "Despedida"}], "tipo": "diaria", "bytes": 7328109}, "2026-12-16": {"fecha": "Miércoles 16 de diciembre de 2026", "corta": "Mié 16 dic", "audio": "audio/2026-12-16.mp3?v=1797425658", "duracion": 898.7, "capitulos": [{"inicio": 0.0, "sec": "Inicio", "titulo": "Presentación"}, {"inicio": 24.99, "sec": "Corrupción de funcionarios", "titulo": "Tacna: condenan a 9 años y 4 meses de prisión a exmayor del Ejército por peculado doloso en el desvío de combustible militar"}, {"inicio": 96.2, "sec": "Corrupción de funcionarios", "titulo": "Caso Interoceánica: Alejandro Toledo encara a la sala en la apelación de su condena de 20 años y 6 meses"}, {"inicio": 142.59, "sec": "Corrupción de funcionarios", "titulo": "Arequipa: Contraloría advierte que la municipalidad provincial dejó perder la viabilidad de un proyecto de transportes de 4 millones 931 mil soles"}, {"inicio": 190.47, "sec": "Corrupción de funcionarios", "titulo": "Virú: cuatro proyectos de la Municipalidad de Guadalupito por S/ 4 millones 902 mil 196 perdieron su viabilidad, advierte la Contraloría"}, {"inicio": 236.53, "sec": "Criminalidad y operativos policiales", "titulo": "Capturan en Santiago de Chile a Óscar Cruz Basilio, presunto cabecilla de «Los Pulpos»"}, {"inicio": 280.46, "sec": "Criminalidad y operativos policiales", "titulo": "Villa El Salvador: Divinrob detiene a tres presuntos integrantes de «Los Alaracos de Villa», vinculados a asaltos a buses"}, {"inicio": 324.77, "sec": "Criminalidad y operativos policiales", "titulo": "La Perla: PNP detiene a alias «Búfalo», presunto «campana» en el ataque a balazos contra la pollería Crisolito"}, {"inicio": 372.57, "sec": "Criminalidad y operativos policiales", "titulo": "San Miguel: cuatro sujetos en moto asaltan tienda de celulares cerca de Plaza San Miguel; dos clientes resultan heridos"}, {"inicio": 417.62, "sec": "Criminalidad y operativos policiales", "titulo": "Rímac: hombre muere tras ser atacado a balazos por un sujeto en moto cerca de su vivienda"}, {"inicio": 459.53, "sec": "Criminalidad y operativos policiales", "titulo": "Chiclayo: Divincri comisa unos 20 kilos de marihuana y detiene a tres presuntos integrantes de «Los Burrier de Lamba»"}, {"inicio": 503.65, "sec": "Criminalidad y operativos policiales", "titulo": "Huancayo: dictan nueve meses de prisión preventiva a dos presuntos integrantes de «Los Malditos de Yanama» por pedir cupos a un taxista"}, {"inicio": 545.9, "sec": "Normativa con incidencia policial", "titulo": "Declaran estado de emergencia en 904 distritos de 19 departamentos por peligro inminente ante déficit hídrico; el Mininter participa en la ejecución (D.S. N.° 158-2026-PCM)"}, {"inicio": 603.76, "sec": "Normativa con incidencia policial", "titulo": "Congreso autoriza el ingreso de militares de EE. UU. con armas de guerra durante 2027 para entrenamiento con las FF. AA. y la PNP (R.L. N.° 32756)"}, {"inicio": 660.05, "sec": "Normativa con incidencia policial", "titulo": "PCM crea un procedimiento excepcional de oficio para declarar y prorrogar estados de emergencia por impacto de daños (D.S. N.° 159-2026-PCM)"}, {"inicio": 710.61, "sec": "Clima", "titulo": "Senamhi: el 16 y 17 de diciembre serían los días más lluviosos en Tumbes y Piura"}, {"inicio": 750.85, "sec": "Clima", "titulo": "Senamhi: Lima podría llegar a 36 °C y registrar lluvias de unos 20 mm al inicio del verano"}, {"inicio": 787.8, "sec": "Indicadores", "titulo": "El dólar"}, {"inicio": 808.27, "sec": "Servicios", "titulo": "Cortes programados de luz y agua"}, {"inicio": 867.65, "sec": "Efemérides", "titulo": "Hoy se conmemora · Un día como hoy"}, {"inicio": 874.7, "sec": "Cierre", "titulo": "Despedida"}], "tipo": "diaria", "bytes": 7190061}, "2026-12-17": {"fecha": "Jueves 17 de diciembre de 2026", "corta": "Jue 17 dic", "audio": "audio/2026-12-17.mp3?v=1797512144", "duracion": 664.8, "capitulos": [{"inicio": 0.0, "sec": "Inicio", "titulo": "Presentación"}, {"inicio": 24.68, "sec": "Corrupción de funcionarios", "titulo": "Arequipa: Contraloría advierte pagos a personal ausente en la descolmatación del río Chili"}, {"inicio": 75.7, "sec": "Corrupción de funcionarios", "titulo": "Huánuco: Contraloría identifica a 17 presuntos responsables por licencias médicas sin verificar en la UGEL"}, {"inicio": 115.76, "sec": "Criminalidad y operativos policiales", "titulo": "Pachacámac: conductor de la empresa Nuevo Perú muere tras ser atacado a balazos por un falso pasajero"}, {"inicio": 166.41, "sec": "Criminalidad y operativos policiales", "titulo": "Candarave: sujetos armados maniatan a dos policías y se llevan armamento de la comisaría de Curibaya; un suboficial herido de bala"}, {"inicio": 214.83, "sec": "Criminalidad y operativos policiales", "titulo": "San Martín de Porres: presidenta de comedor popular muere tras ser atacada a balazos en la puerta de su casa"}, {"inicio": 262.57, "sec": "Criminalidad y operativos policiales", "titulo": "Rímac: adolescente de 15 años muere tras ser atacado a balazos en la avenida El Sol"}, {"inicio": 299.93, "sec": "Criminalidad y operativos policiales", "titulo": "Celendín: operativo contra la minería ilegal deja ocho detenidos y ocho bocaminas destruidas en Sorocucho"}, {"inicio": 344.06, "sec": "Criminalidad y operativos policiales", "titulo": "Trujillo: Terna detiene a tres presuntos vendedores de droga al menudeo en la avenida Pedro Muñiz"}, {"inicio": 381.95, "sec": "Criminalidad y operativos policiales", "titulo": "La Esperanza: Divincri captura a tres presuntos integrantes de «Los Malditos del Hacha» investigados por la muerte de una enfermera en San Pedro de Lloc"}, {"inicio": 431.09, "sec": "Criminalidad y operativos policiales", "titulo": "Chicama: lanzan bomba molotov contra vivienda de dirigente vecinal y dejan carta que exige S/ 50 mil"}, {"inicio": 469.04, "sec": "Orden interno y coyuntura política", "titulo": "JNJ destituye a la exfiscal de la Nación Delia Espinoza y a la fiscal superior Marita Barreto"}, {"inicio": 526.14, "sec": "Orden interno y coyuntura política", "titulo": "Huancayo: paro de transportistas contra el Plan Regulador de Rutas termina en enfrentamiento con la Policía"}, {"inicio": 574.17, "sec": "Clima", "titulo": "Cenepred: más de 600,000 personas de Lima y Callao están en riesgo muy alto por lluvias intensas en el verano de 2027"}, {"inicio": 626.61, "sec": "Efemérides", "titulo": "Hoy se conmemora · Un día como hoy"}, {"inicio": 639.46, "sec": "Cierre", "titulo": "Despedida"}], "tipo": "diaria", "bytes": 5319213}, "2026-12-18": {"fecha": "Viernes 18 de diciembre de 2026", "corta": "Vie 18 dic", "audio": "audio/2026-12-18.mp3?v=1797598571", "duracion": 758.5, "capitulos": [{"inicio": 0.0, "sec": "Inicio", "titulo": "Presentación"}, {"inicio": 26.65, "sec": "Corrupción de funcionarios", "titulo": "Huánuco: juez debe resolver pedido para ampliar la prisión preventiva de cuatro policías investigados por cobros a alumnos"}, {"inicio": 93.88, "sec": "Criminalidad y operativos policiales", "titulo": "Rímac: colectivero muere tras ser atacado a balazos en la Vía de Evitamiento; colegas reciben mensaje amenazante atribuido a «Los Emes»"}, {"inicio": 143.46, "sec": "Criminalidad y operativos policiales", "titulo": "Lima y Callao: Dirincri detiene a 31 presuntos «prestacuentas» de redes de extorsión"}, {"inicio": 194.84, "sec": "Criminalidad y operativos policiales", "titulo": "Cercado de Lima: detonan explosivo en la puerta de una óptica del jirón Rufino Torrico"}, {"inicio": 238.67, "sec": "Criminalidad y operativos policiales", "titulo": "La Perla: disparan cinco veces contra una cebichería con comensales en la avenida Haya de la Torre"}, {"inicio": 281.99, "sec": "Criminalidad y operativos policiales", "titulo": "Ventanilla: PNP captura a presunto integrante de «Los Babys de Inca Wasi» con dos artefactos explosivos"}, {"inicio": 326.14, "sec": "Criminalidad y operativos policiales", "titulo": "San Martín de Porres: detonan explosivo frente a vivienda multifamiliar en Villa Génova"}, {"inicio": 365.12, "sec": "Sector Interior e institucional", "titulo": "Difunden video de bodycam de la intervención al diputado Heber López, que alude al ministro del Interior ante el policía"}, {"inicio": 410.95, "sec": "Normativa con incidencia policial", "titulo": "Declaran estado de emergencia por 60 días en el distrito de Ascensión, Huancavelica, tras deslizamiento"}, {"inicio": 465.84, "sec": "Normativa con incidencia policial", "titulo": "TC aclara que la PNP tiene a su cargo las acciones operativas en la investigación preliminar"}, {"inicio": 516.32, "sec": "Orden interno y coyuntura política", "titulo": "Martha Moyano juramenta como ministra de Desarrollo e Inclusión Social"}, {"inicio": 542.6, "sec": "Internacional", "titulo": "Perú y Corea firman acuerdos de industria naval en la Base Naval del Callao"}, {"inicio": 582.74, "sec": "Clima", "titulo": "Huancavelica: sube a 19 el número de fallecidos por el deslizamiento en Ascensión; 13 siguen desaparecidos"}, {"inicio": 628.6, "sec": "Clima", "titulo": "Lluvias en Lima"}, {"inicio": 648.99, "sec": "Indicadores", "titulo": "El dólar"}, {"inicio": 659.62, "sec": "Servicios", "titulo": "Cortes programados de luz y agua"}, {"inicio": 726.11, "sec": "Efemérides", "titulo": "Hoy se conmemora · Un día como hoy"}, {"inicio": 734.51, "sec": "Cierre", "titulo": "Despedida"}], "tipo": "diaria", "bytes": 6068589}, "2026-12-19": {"fecha": "Sábado 19 de diciembre de 2026", "corta": "Sáb 19 dic", "audio": "audio/2026-12-19.mp3?v=1797684779", "duracion": 620.2, "capitulos": [{"inicio": 0.0, "sec": "Inicio", "titulo": "Presentación"}, {"inicio": 26.51, "sec": "Corrupción de funcionarios", "titulo": "Moquegua: Poder Judicial ratifica condena de 14 años de prisión contra Martín Vizcarra por los casos Lomas de Ilo y Hospital de Moquegua"}, {"inicio": 90.3, "sec": "Corrupción de funcionarios", "titulo": "Anillo Vial Periférico: Contraloría cuestiona a ocho funcionarios de Ositrán por avalar experiencia presuntamente no válida del consorcio supervisor"}, {"inicio": 138.46, "sec": "Corrupción de funcionarios", "titulo": "Asesor de la presidenta Fujimori no registra título profesional en la Sunedu ni ha presentado su declaración de intereses, según La República"}, {"inicio": 193.87, "sec": "Criminalidad y operativos policiales", "titulo": "Ventanilla: dos jóvenes mueren tras ser atacados a balazos por sujetos en moto en la avenida La Playa"}, {"inicio": 238.27, "sec": "Criminalidad y operativos policiales", "titulo": "Chiclayo: dirigente de transporte muere tras ser atacado a balazos frente a su vivienda; familia sospecha de extorsión"}, {"inicio": 293.15, "sec": "Criminalidad y operativos policiales", "titulo": "Trujillo: arrojan explosivo contra la puerta de una tienda de ropa en la urbanización Chicago"}, {"inicio": 329.49, "sec": "Carrera policial y bienestar", "titulo": "Ate: condenan a ocho suboficiales de la comisaría Vitarte por cobrar coimas a conductores en la Carretera Central; pierden el grado policial"}, {"inicio": 398.08, "sec": "Normativa con incidencia policial", "titulo": "Gobierno publica la Ley MAPE: el Reinfo cierra el 31 de diciembre y se fijan penas de 5 a 8 años por minería ilegal"}, {"inicio": 463.92, "sec": "Orden interno y coyuntura política", "titulo": "Presidenta Fujimori convoca a un «gran encuentro por el Perú» contra la ilegalidad y advierte cárcel a mineros que sigan en la informalidad"}, {"inicio": 515.67, "sec": "Clima", "titulo": "Huancavelica: Diresa eleva a al menos 20 los fallecidos por el deslizamiento en Ascensión; Mindef envía 42 militares"}, {"inicio": 563.24, "sec": "Clima", "titulo": "Lluvias en Lima"}, {"inicio": 584.89, "sec": "Efemérides", "titulo": "Hoy se conmemora · Un día como hoy"}, {"inicio": 594.87, "sec": "Cierre", "titulo": "Despedida"}], "tipo": "diaria", "bytes": 4962477}}};
+const $ = id => document.getElementById(id);
+const esc = t => String(t).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"})[c]);
+const A = $("audio");
+let actual = -1;
+const claves = Object.keys(D.dias).sort().reverse();
+let F = claves[0], E = D.dias[F], C = E.capitulos;
+let listo = false, pendiente = null, urlBlob = null, pedido = 0;
+function cargar() {
+  const mio = ++pedido; listo = false; pendiente = null;
+  A.src = E.audio; A.load();                       // empieza a sonar de inmediato, de corrido
+  $("t2").textContent = "cargando…";
+  fetch(E.audio).then(r => { if (!r.ok) throw 0; return r.blob(); }).then(b => {
+    if (mio !== pedido) return;
+    const t = pendiente ?? A.currentTime, sonaba = !A.paused;
+    if (urlBlob) URL.revokeObjectURL(urlBlob);
+    urlBlob = URL.createObjectURL(b);
+    A.src = urlBlob; listo = true;
+    A.addEventListener("loadedmetadata", () => { A.currentTime = t; pendiente = null; pintar(); if (sonaba) A.play().catch(() => {}); }, { once: true });
+  }).catch(() => { listo = true; });
+}
+function saltar(t) {
+  t = Math.max(0, Math.min(dur() - 0.5, t));
+  if (!listo) { pendiente = t; actual = -1; pintarEn(t); return; }
+  A.currentTime = t; pintar();
+}
+function pintarEn(t) { const k = cap(t); actual = k; $("sec").textContent = C[k].sec; $("tit").textContent = C[k].titulo;
+  document.querySelectorAll("#lista li").forEach((li, i) => li.setAttribute("aria-current", i === k)); }
+function elegir() {
+  const h = location.hash.replace("#d", "") || new URLSearchParams(location.search).get("d") || "";
+  F = D.dias[h] ? h : claves[0]; E = D.dias[F]; C = E.capitulos; actual = -1;
+  cargar();
+  $("fecha").textContent = E.fecha.replace(/ de \d{4}$/, "");
+  $("lista").innerHTML = C.map((c, i) =>
+    `<li><button data-i="${i}"><span class="m">${mmss(c.inicio)}</span><span class="t"><span class="s">${esc(c.sec)}</span>${esc(c.titulo)}</span></button></li>`).join("");
+  document.querySelectorAll("#lista button").forEach(b => b.onclick = () => ir(+b.dataset.i));
+  $("dias").innerHTML = claves.map(k => `<a href="#d${k}" aria-current="${k === F}">${esc(D.dias[k].corta)}</a>`).join("");
+  pintar();
+  ofrecer();
+}
+// avance guardado solo en este teléfono, por edición
+const clave = () => "cn-avance-" + F;
+function ofrecer() {
+  $("retomar").hidden = true;
+  let t = 0; try { t = +localStorage.getItem(clave()) || 0; } catch (e) {}
+  if (t > 10 && t < E.duracion - 30) {
+    $("retomarTxt").textContent = `¿Continuar desde ${mmss(t)}?`;
+    $("retomar").hidden = false;
+    $("seguir").onclick = () => { $("retomar").hidden = true; saltar(t); A.play().catch(() => {}); };
+    $("inicio").onclick = () => { $("retomar").hidden = true; saltar(0); A.play().catch(() => {}); };
+  }
+}
+let ultimoGuardado = 0;
+A.addEventListener("timeupdate", () => {
+  if (pendiente !== null || Math.abs(A.currentTime - ultimoGuardado) < 3) return;
+  ultimoGuardado = A.currentTime;
+  try { localStorage.setItem(clave(), String(A.currentTime)); } catch (e) {}
+});
+A.addEventListener("play", () => { $("retomar").hidden = true; });
+const mmss = s => { s = Math.max(0, Math.floor(s)); return `${Math.floor(s / 60)}:${String(s % 60).padStart(2, "0")}`; };
+const dur = () => (isFinite(A.duration) && A.duration) || E.duracion;
+const cap = t => { let k = 0; C.forEach((c, i) => { if (t + 0.3 >= c.inicio) k = i; }); return k; };
+
+
+function pintar() {
+  if (pendiente !== null) return;
+  const t = A.currentTime, k = cap(t);
+  $("avance").style.width = (100 * t / dur()) + "%";
+  $("t1").textContent = mmss(t); $("t2").textContent = "-" + mmss(dur() - t);
+  if (k !== actual) {
+    actual = k; $("sec").textContent = C[k].sec; $("tit").textContent = C[k].titulo;
+    document.querySelectorAll("#lista li").forEach((li, i) => li.setAttribute("aria-current", i === k));
+    if ("mediaSession" in navigator) navigator.mediaSession.metadata = new MediaMetadata({
+      title: C[k].titulo, artist: "CAUDINOTICIAS · " + C[k].sec, album: E.fecha,
+      artwork: [{ src: new URL("portada.jpg", location.href).href, sizes: "1400x1400", type: "image/jpeg" }] });
+  }
+}
+function icono() {
+  const on = !A.paused;
+  $("ico").innerHTML = on ? '<path d="M6 5h4v14H6zM14 5h4v14h-4z"/>' : '<path d="M8 5v14l11-7z"/>';
+  $("play").setAttribute("aria-label", on ? "Pausar" : "Escuchar");
+}
+function ir(k) { k = Math.max(0, Math.min(C.length - 1, k)); saltar(C[k].inicio); if (A.paused) A.play().catch(() => {}); }
+
+$("play").onclick = () => A.paused ? A.play().catch(() => {}) : A.pause();
+const ahora = () => pendiente ?? A.currentTime;
+$("ant").onclick = () => ir(ahora() - C[cap(ahora())].inicio > 3 ? cap(ahora()) : cap(ahora()) - 1);
+$("sig").onclick = () => ir(cap(ahora()) + 1);
+$("barra").onclick = e => { const r = e.currentTarget.getBoundingClientRect(); saltar(dur() * (e.clientX - r.left) / r.width); };
+A.addEventListener("timeupdate", pintar); A.addEventListener("play", icono); A.addEventListener("pause", icono);
+A.addEventListener("loadedmetadata", pintar);
+if ("mediaSession" in navigator) {
+  navigator.mediaSession.setActionHandler("previoustrack", () => $("ant").onclick());
+  navigator.mediaSession.setActionHandler("nexttrack", () => $("sig").onclick());
+  const ms = (a, f) => { try { navigator.mediaSession.setActionHandler(a, f); } catch (e) {} };
+  ms("play", () => A.play().catch(() => {}));
+  ms("pause", () => A.pause());
+  ms("seekbackward", d => saltar(A.currentTime - ((d && d.seekOffset) || 15)));
+  ms("seekforward", d => saltar(A.currentTime + ((d && d.seekOffset) || 15)));
+  ms("seekto", d => saltar(d.seekTime));
+  const posicion = () => { try { if (isFinite(A.duration)) navigator.mediaSession.setPositionState({ duration: A.duration, position: Math.min(A.currentTime, A.duration), playbackRate: A.playbackRate }); } catch (e) {} };
+  A.addEventListener("loadedmetadata", posicion); A.addEventListener("seeked", posicion); A.addEventListener("play", posicion);
+  A.addEventListener("play", () => { navigator.mediaSession.playbackState = "playing"; });
+  A.addEventListener("pause", () => { navigator.mediaSession.playbackState = "paused"; });
+}
+window.addEventListener("hashchange", elegir);
+elegir();
+
+// navegador interno (visor de PDF, apps de mensajería o de Claude): pasar solo al navegador del teléfono
+(function () {
+  const ua = navigator.userAgent || "";
+  const android = /Android/i.test(ua);
+  const interno = (android && /; wv\)/.test(ua)) || /FBAN|FBAV|Instagram|Line\/|WhatsApp|GSA\//i.test(ua);
+  if (!interno || !android) return;
+  const destino = location.origin + location.pathname + "?d=" + F;      // la fecha va como ?d= (el # no viaja dentro de intent://)
+  // sin "package": Android abre el navegador predeterminado o muestra «Abrir con…» para elegir
+  const intento = "intent://" + destino.replace(/^https?:\/\//, "") +
+    "#Intent;scheme=https;action=android.intent.action.VIEW;category=android.intent.category.BROWSABLE;S.browser_fallback_url=" +
+    encodeURIComponent(destino) + ";end";
+  // varios caminos, porque cada visor maneja los enlaces a su manera
+  $("abrirChrome").href = destino;
+  $("abrirChrome").onclick = ev => {
+    ev.preventDefault();
+    let w = null; try { w = window.open(destino, "_blank"); } catch (e) {}
+    setTimeout(() => { location.href = intento; }, 250);
+    setTimeout(() => { location.href = "googlechrome://navigate?url=" + encodeURIComponent(destino); }, 900);
+  };
+  $("copiar").onclick = ev => {
+    ev.preventDefault();
+    const ok = () => { $("copiar").textContent = "¡Copiado! Pégalo en Chrome"; };
+    try { navigator.clipboard.writeText(destino).then(ok, () => prompt0()); } catch (e) { prompt0(); }
+    function prompt0() { const t = document.createElement("textarea"); t.value = destino; document.body.appendChild(t); t.select();
+      try { document.execCommand("copy"); ok(); } catch (e) { $("copiar").textContent = destino; } t.remove(); }
+  };
+  $("abrir").hidden = false;                                           // queda como respaldo si el salto automático no ocurre
+  let ya = false; try { ya = sessionStorage.getItem("cn-salto") === "1"; sessionStorage.setItem("cn-salto", "1"); } catch (e) {}
+  if (!ya) setTimeout(() => { location.href = intento; }, 300);
+})();
+</script>
+
+</body>
+</html>

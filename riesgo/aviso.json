@@ -1,0 +1,36 @@
+{
+ "revisado": "2026-12-17",
+ "aviso": {
+  "numero": "520",
+  "inicio": "2026-12-15",
+  "fin": "2026-12-17",
+  "mm": "0.5 a 4.5 mm",
+  "texto": "Lluvia ligera y llovizna previstas para el jueves 17 en la costa central, con Lima Metropolitana incluida.",
+  "fuente": {
+   "url": "https://sigrid.cenepred.gob.pe/sigridv3/documento/23801/descargar",
+   "medio": "CENEPRED, aviso 520"
+  }
+ },
+ "pronosticos": [
+  {
+   "titulo": "Javier Mora (Senamhi), 22 al 24 de diciembre",
+   "mm": "5 a 8 mm",
+   "texto": "En la ciudad, según el viento; más de 12 mm en Chosica, Chaclacayo y Matucana. Dijo que habrá un aviso más preciso.",
+   "fuente": {
+    "url": "https://andina.pe/agencia/noticia-senamhi-lluvias-12-milimetros-caeran-sobre-lima-antes-navidad-que-zonas-1103981.aspx",
+    "medio": "Andina"
+   }
+  },
+  {
+   "titulo": "Grinia Ávalos (Senamhi), 22 al 26 de diciembre",
+   "mm": "Posibles lluvias fuertes",
+   "texto": "Sin cifra para esos días y con margen de incertidumbre. Señaló 17 mm como umbral de preocupación para la capital.",
+   "fuente": {
+    "url": "https://www.infobae.com/peru/2026/12/17/que-dias-de-diciembre-podrian-registrarse-lluvias-fuertes-en-lima-senamhi-fijo-el-umbral-de-preocupacion/",
+    "medio": "Infobae"
+   }
+  }
+ ],
+ "resumen_pronostico": "voceros del Senamhi ven posibles lluvias del 22 al 26 de diciembre; la estimación para la ciudad es de 5 a 8 mm, según Javier Mora. Aún no hay un aviso oficial para esas fechas.",
+ "nota": "Los pronósticos dados a medios no son avisos oficiales y pueden cambiar. El pronóstico del aviso 522 (18 al 20 de diciembre) no da cifras para Lima."
+}

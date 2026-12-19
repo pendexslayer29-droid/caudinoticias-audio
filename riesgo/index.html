@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8">
+<title>Lima ante El Niño</title>
+<meta name="claude:search" content="Guía de riesgo por lluvias en Lima Metropolitana y Callao, distrito por distrito. Se elige un distrito y muestra tres zonas (laderas y quebradas, parte baja, ribera del río) con puntos críticos, población expuesta, puentes, pasos a desnivel, aviso de lluvia y qué hacer. Mapa de riesgo, inundaciones, huaicos, Fenómeno El Niño, CAUDINOTICIAS.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700&family=Source+Sans+3:wght@400;600;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0c1c1e);--ink:light-dark(#14282b,#e6efee);--soft:light-dark(#50666a,#a3b8b8);--line:light-dark(#cfdcdc,#2b4346);--deep:#0b5560;--mud:light-dark(#8f4a1f,#e2a073);--water:light-dark(#0b6f80,#6cc9d6);--hot:light-dark(#c5281c,#ff8475);--hi:light-dark(#e07a3f,#e8955f);--mid:light-dark(#9dbfc2,#5b8589);--pane:light-dark(#eef4f3,#142a2d)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}html{scroll-padding-top:16px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 'Source Sans 3',system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Sora,system-ui,sans-serif;line-height:1.12;margin:0;text-wrap:balance}h2{font-size:clamp(24px,4vw,32px)}h3{font-size:19px}
+p{margin:0;max-width:68ch}a{color:inherit}.in{max-width:1120px;margin:auto}.band{padding:clamp(28px,5vw,52px) max(5vw,16px)}
+.s{color:var(--soft);font-size:15px}
+button,select,input{font:inherit;font-size:16px;min-height:46px;border-radius:8px;color:inherit}
+:focus-visible{outline:3px solid var(--hi);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<style>
+.top{background:var(--deep);color:#fff;padding-bottom:0}.top h1{font-size:clamp(34px,7vw,52px)}.top p{margin-top:10px;font-size:18px;color:#dcefee}
+.pick{margin:20px 0 4px;display:grid;gap:6px;max-width:460px}.pick label{font-weight:600}
+.pick select{background:#fff;color:#14282b;border:0;padding:0 14px;font-weight:600;width:100%}
+#corte{display:block;width:100%;height:auto}
+.off{opacity:.16}
+</style>
+<header class="band top"><div class="in">
+<h1>Lima ante El Niño</h1>
+<p>Dónde se concentra el riesgo en cada distrito si llueve fuerte: laderas, parte baja y ribera.</p>
+<div class="pick"><label for="dist">Elige tu distrito</label><select id="dist"></select></div>
+<svg id="corte" viewBox="0 0 900 330" role="img" aria-label="Esquema de corte: ladera con quebrada a la izquierda, ciudad baja con paso a desnivel al centro y río con puente a la derecha">
+<path d="M0 120Q70 60 130 96T260 150T420 215H900V330H0Z" fill="#2c737c" opacity=".6"/>
+<g stroke="#9ed3d8" stroke-width="2.5" opacity=".55" stroke-linecap="round" id="rain"></g>
+<path d="M0 78Q60 34 112 70L176 136Q230 196 318 238V330H0Z" fill="#b08a63"/><path d="M0 78Q60 34 112 70L90 150Q70 240 120 330H0Z" fill="#c9a57c"/>
+<g id="gM"><path d="M108 70Q126 120 160 150T214 208T330 240L352 262H262Q190 240 168 196T108 70Z" fill="#7a3d17"/><g fill="#5a2a0d"><circle cx="172" cy="178" r="8"/><circle cx="214" cy="222" r="11"/><circle cx="266" cy="244" r="9"/><circle cx="308" cy="250" r="7"/></g></g>
+<path d="M318 238H664V330H318Z" fill="#d9dedb"/>
+<g fill="#f3e9da"><path d="M30 108h34v28H30zM52 148h36v30H52zM20 190h38v32H20z"/></g><g fill="#a34e38"><path d="M30 102h34v7H30zM52 142h36v7H52zM20 184h38v7H20z"/></g>
+<g fill="#f7f4ec"><path d="M372 160h52v78h-52zM430 186h40v52h-40zM600 170h50v68h-50z"/></g><g fill="#e3b45f"><path d="M372 160h14v78h-14zM600 170h12v68h-12z"/></g><g fill="#0b5560"><path d="M394 174h9v11h-9zM409 174h9v11h-9zM394 196h9v11h-9zM409 196h9v11h-9zM440 200h8v10h-8zM454 200h8v10h-8zM620 186h9v11h-9zM634 186h9v11h-9zM620 208h9v11h-9z"/></g>
+<path d="M474 238Q500 238 512 290H566Q578 238 602 238Z" fill="#4c5f62"/><path d="M506 226h66v13h-66z" fill="#8c9a99"/>
+<g id="gL"><path d="M503 264Q520 259 539 264T575 264L566 290H512Z" fill="#48b3c4"/><path d="M522 252h34l6 9h6v10h-52v-10h3z" fill="#c5281c"/><path d="M503 268Q520 263 539 268T574 268L566 290H512Z" fill="#48b3c4" opacity=".85"/></g>
+<path d="M664 238Q690 240 700 300H900V330H664Z" fill="#c9a57c"/><path d="M664 238Q690 240 704 330H664Z" fill="#b08a63"/><path d="M696 284H900V330H703Z" fill="#2b93a6"/>
+<g id="gR"><path d="M672 250Q720 240 780 250T900 248V330H700Z" fill="#48b3c4"/><g stroke="#d6f1f3" stroke-width="3" fill="none"><path d="M706 270q24-9 48 0t48 0M760 296q24-9 48 0t48 0"/></g></g>
+<path d="M660 222H900V236H660Z" fill="#e8ebe7"/><path d="M738 236h20v94h-20zM846 236h20v94h-20z" fill="#b6c0bd"/><path d="M664 206H900V210H664Z" fill="#e8ebe7"/><path d="M690 208v14M730 208v14M770 208v14M810 208v14M850 208v14M888 208v14" stroke="#e8ebe7" stroke-width="4"/>
+</svg></div></header>
+<style>
+.zonas{background:var(--bg);padding-top:0}.cols{display:grid;grid-template-columns:37fr 37fr 26fr}.cols a{text-decoration:none;padding:14px 10px 14px 0;line-height:1.25;border-bottom:4px solid}.cols a+a{padding-left:10px}.cols b{display:block;font:700 clamp(15px,2.6vw,21px)/1.15 Sora,sans-serif}.cols span{font-size:15px;color:var(--soft)}
+.cM{border-color:var(--mud)!important}.cL{border-color:var(--hot)!important}.cR{border-color:var(--water)!important}
+#nom{font-size:clamp(28px,5vw,40px);margin:30px 0 6px}
+.bar{display:flex;height:34px;border-radius:6px;overflow:hidden;margin:18px 0 10px;background:var(--pane)}.bar i{height:100%}
+.ni{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:0}.ni div{border-top:0}.ni dt{font-size:15px;color:var(--soft)}.ni dd{margin:0;font:700 clamp(20px,4.6vw,30px)/1.1 Sora,sans-serif}.ni dt::before{content:"";display:inline-block;width:11px;height:11px;border-radius:3px;margin-right:6px;background:var(--c)}
+.z{display:grid;gap:10px;padding:26px 0;border-top:1px solid var(--line)}.z ul{list-style:none;margin:0;padding:0}.z li{padding:9px 0;border-top:1px solid var(--line)}.z li:first-child{border:0}
+.t{display:inline-block;font-size:13px;font-weight:600;color:var(--soft)}.z li .t{display:block}.z .do{background:var(--pane);padding:12px 14px;border-radius:8px}
+#zM h3{color:var(--mud)}#zL h3{color:var(--hot)}#zR h3{color:var(--water)}
+@media(min-width:860px){.z{grid-template-columns:260px 1fr}.z h3{grid-row:span 4}}
+</style>
+<main class="band zonas"><div class="in">
+<nav class="cols" aria-label="Zonas del distrito"><a class="cM" href="#zM"><b>Laderas y quebradas</b><span id="nM"></span></a><a class="cL" href="#zL"><b>Parte baja y pistas</b><span id="nL"></span></a><a class="cR" href="#zR"><b>Ribera del río</b><span id="nR"></span></a></nav>
+<p class="s" style="margin-top:10px">El dibujo es un esquema, no un mapa. Las zonas sin puntos identificados se ven atenuadas.</p>
+<h2 id="nom"></h2><p id="lead"></p>
+<div class="bar" id="bar" aria-hidden="true"></div><dl class="ni" id="ni"></dl>
+<p class="s" style="margin:10px 0 24px">Personas que viven en manzanas expuestas a inundación o aniego, por nivel de riesgo. CENEPRED, Tabla 17.</p>
+<section class="z" id="zM"></section><section class="z" id="zL"></section><section class="z" id="zR"></section>
+</div></main>
+<style>
+.av{background:var(--deep);color:#fff}.av .s{color:#c9e2e2}.g{display:grid;gap:26px;margin-top:22px}.g b.n{display:block;font:700 clamp(26px,3.4vw,38px)/1.1 Sora,sans-serif;margin:4px 0}.g h3{font-size:17px}
+@media(min-width:800px){.g{grid-template-columns:repeat(3,minmax(0,1fr))}}
+</style>
+<section class="band av" id="aviso"><div class="in"><h2>¿Va a llover en Lima?</h2><p id="est" style="margin-top:10px;font-weight:600"></p><div class="g" id="avs"></div><p class="s" id="avn" style="margin-top:22px"></p></div></section>
+<style>
+.f{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0}.f button{border:1px solid var(--line);background:none;padding:0 14px;cursor:pointer}.f button[aria-pressed=true]{background:var(--deep);border-color:var(--deep);color:#fff}
+#q,#qp{width:100%;max-width:460px;border:1px solid var(--soft);background:var(--bg);padding:0 14px}
+#lista{display:grid;column-gap:36px}#lista button{display:grid;grid-template-columns:1fr auto;gap:2px 10px;text-align:left;border:0;border-top:1px solid var(--line);border-radius:0;background:none;padding:10px 0;cursor:pointer}#lista button:hover b{text-decoration:underline}#lista .w{grid-column:1/-1;height:7px;background:var(--pane);border-radius:4px}#lista .w i{display:block;height:100%;background:var(--hot);border-radius:4px}#lista .t{grid-column:1/-1}
+#pasos{columns:2 320px;column-gap:36px;list-style:none;padding:0;margin:18px 0}#pasos li{break-inside:avoid;padding:9px 0;border-bottom:1px solid var(--line)}
+@media(min-width:800px){#lista{grid-template-columns:1fr 1fr}}
+.alt{background:var(--pane)}.alt input{background:var(--bg)}
+</style>
+<section class="band" id="todos"><div class="in"><h2>Los 50 distritos, por tipo de peligro</h2>
+<p style="margin-top:10px">Orden: personas en riesgo muy alto de inundación o aniego. Los huaicos se miden aparte y no entran en esa cifra.</p>
+<div class="f" id="fil"><button data-f="" aria-pressed="true">Todos</button><button data-f="M" aria-pressed="false">Con huaicos</button><button data-f="R" aria-pressed="false">Con río</button></div>
+<label for="q" class="s">Buscar distrito o lugar</label><br><input id="q" type="search" placeholder="Ej. Huaycán, Canto Chico" autocomplete="off"><p class="s" id="cnt" style="margin:10px 0" aria-live="polite"></p><div id="lista"></div></div></section>
+<section class="band alt" id="vias"><div class="in"><h2>21 pasos a desnivel que podrían anegarse</h2><p style="margin-top:10px">Son 21 de los 34 que evaluó el CENEPRED. El estudio no indica en qué distrito está cada uno. Los otros 13 no figuran con aniego, pero eso no los hace seguros.</p>
+<p style="margin:14px 0 6px"><label for="qp" class="s">Buscar avenida</label></p><input id="qp" type="search" placeholder="Ej. Javier Prado" autocomplete="off"><ul id="pasos"></ul></div></section>
+<style>.em{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:16px;margin:22px 0}.em b{display:block;font:700 34px/1.1 Sora,sans-serif;color:var(--hot)}.do2{padding-left:20px;margin:16px 0;max-width:68ch}.do2 li{margin:8px 0}.src li{margin:10px 0;overflow-wrap:anywhere}</style>
+<section class="band" id="hacer"><div class="in"><h2>Antes de que llueva</h2><ul class="do2"><li>Ubica en cuál de las tres zonas está tu casa y acuerda con tu familia una ruta y un punto de encuentro.</li><li>Limpia techos, canaletas y desagües. No arrojes basura ni desmonte al río o a la quebrada.</li><li>Ten lista la mochila de emergencia: agua, alimentos, abrigo, linterna, radio a pilas, medicinas y documentos.</li><li>Si el agua entra, corta la electricidad solo si puedes hacerlo sin pisar agua, y sube al piso más alto.</li></ul>
+<div class="em"><div><b>116</b>Bomberos</div><div><b>105</b>Policía</div><div><b>106</b>SAMU</div><div><b>115</b>Defensa Civil</div><div><b>119</b>Mensajes de voz en emergencia</div></div></div></section>
+<section class="band alt" id="fuentes"><div class="in"><h2>De dónde sale cada dato</h2><p style="margin-top:10px">Estar en la lista indica exposición, no que el lugar se vaya a inundar. Donde dice “sin punto identificado”, las fuentes revisadas no nombran ninguno; no significa que no haya riesgo.</p>
+<ul class="do2 src" id="src"></ul>
+<p class="s">Cada entidad mide algo distinto, por eso no se suman en un solo puntaje. Falta el detalle por manzana (Anexo 1 del CENEPRED) y los nombres de las 147 zonas críticas que el Ingemmet reporta en 2026 para Lima Metropolitana. Se dejó fuera la lista del Ingemmet de noviembre porque corresponde a un sismo, no a lluvias.</p>
+<p class="s" style="margin-top:14px">CAUDINOTICIAS. Elaborado por Jorge Luis Jiménez Aguilar con asistencia de IA a partir de fuentes abiertas. No es un documento oficial. Puntos y cifras por distrito al 16 de diciembre de 2026; el aviso de lluvia lleva su propia fecha de revisión.</p></div></section>
+<script>{
+const $=i=>document.getElementById(i),nf=n=>String(n).replace(/\B(?=(\d{3})+$)/g,' '),no=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase(),sl=s=>no(s).replace(/[^a-z]+/g,'-').replace(/-$/,'');
+// distrito|viviendas muy alto|personas muy alto|alto|medio|total
+const D=`Ancón|1531|3043|4475|2818|10336
+Ate|8818|24960|18814|14747|58526
+Barranco|999|2802|4845|2181|9828
+Breña|276|665|84|55|804
+Carabayllo|6333|16779|13242|15514|45535
+Chaclacayo|1534|4320|3334|5796|13450
+Chorrillos|9112|26286|27247|23815|77348
+Cieneguilla|2000|4026|1849|2242|8121
+Comas|10748|30918|29083|29730|89731
+El Agustino|2928|8670|6382|5061|20113
+Independencia|998|2712|2916|2013|7641
+Jesús María|9968|21833|8241|8187|38261
+La Molina|3315|8521|16626|6552|31699
+La Victoria|6931|15566|9964|14928|40460
+Lima (Cercado)|6666|16185|11079|11448|38712
+Lince|4887|10505|8138|6788|25431
+Los Olivos|7198|19353|13998|15487|48838
+Lurigancho-Chosica|5532|13758|13156|14091|41007
+Lurín|4296|12258|8142|5242|25648
+Magdalena del Mar|3749|9205|10230|11935|31370
+Miraflores|835|1737|1892|5125|8754
+Pachacámac|3007|7545|5088|4383|17021
+Pucusana|0|0|0|4|4
+Pueblo Libre|903|2268|5536|2189|9993
+Puente Piedra|21593|58807|23177|20325|102309
+Punta Hermosa|455|722|593|408|1723
+Punta Negra|105|174|163|65|402
+Rímac|545|2283|23271|7844|33399
+San Bartolo|98|238|1041|600|1879
+San Borja|1134|2925|4035|6623|13583
+San Isidro|4609|9161|9537|10477|29175
+San Juan de Lurigancho|41590|115756|83618|81314|280688
+San Juan de Miraflores|8512|26377|13714|9709|49800
+San Luis|419|968|851|540|2361
+San Martín de Porres|6379|15535|23631|24467|63633
+San Miguel|824|2327|6100|3942|12369
+Santa Anita|3883|10234|4453|3053|17740
+Santa María del Mar|126|277|241|127|645
+Santa Rosa|359|947|873|1222|3042
+Santiago de Surco|11500|32632|30599|32280|95512
+Surquillo|1291|3334|4573|4829|12736
+Villa El Salvador|2046|6918|3140|838|10896
+Villa María del Triunfo|5414|16756|10788|9799|37343
+Bellavista|309|943|1911|1574|4428
+Callao|7263|23973|32767|23396|80136
+Carmen de la Legua Reynoso|0|0|458|0|458
+La Perla|2365|7565|6287|3651|17503
+Ventanilla|2107|6783|10552|3485|20822
+La Punta|0|0|0|0|0
+Mi Perú|0|0|0|0|0`.split('\n').map(l=>{const a=l.split('|');return{n:a[0],id:sl(a[0]),v:+a[1],x:+a[2],a:+a[3],m:+a[4],t:+a[5],M:[],R:[],L:[]}});
+const by=Object.fromEntries(D.map(d=>[d.n,d])),LU='Lurigancho-Chosica',SJL='San Juan de Lurigancho',SMP='San Martín de Porres',CL='Carmen de la Legua Reynoso',LC='Lima (Cercado)';
+const add=(k,n,tag,arr)=>arr.forEach(p=>by[n][k].push([p,tag]));
+const I='Ingemmet, informe 2020',U='Plan UGEL 06, septiembre de 2026',G='Ingemmet, mapa citado por Perú21';
+add('M','Villa María del Triunfo',I,['Manchay Bajo']);
+add('M','Cieneguilla',I,['Quebrada Tinajas','Huaycán de Cieneguilla']);add('M','Cieneguilla',U,['Quebrada Río Seco','Quebrada Los Molles / Molle Alto']);
+add('M','Pachacámac',I,['Quebrada Tambo-Inga-Pampa Flores','Quebrada Golondrina','Pampa Las Flores','Pedregal']);
+add('M','Ate',I,['Huaycán-Pariachi-Gloria']);add('M','Ate',U,['Huaycán, zonas U, X, M, S, T, Q, Z y N','Horacio Zevallos','Sector sur de Fundo Barbadillo']);
+add('M',LU,I,['Quebrada Huaycoloro','Quebrada Vizcachera','Quebrada Tensómetro','Saracoto','Valle El Triunfo','Anexo 8 Jicamarca','AA.HH. Unión Juventud Pachacutec / Tulipanes','Quebrada California','Quebrada Libertad','Quebrada La Ronda','Quebrada Pedregal','Quebrada La Cantuta','Quebrada Santa María']);
+add('M',LU,U,['Quebrada Corrales–Rayos del Sol','Quebrada Carossio','Quebrada Quirio','Quebrada Yanacoto','Quebrada Chacrasana','Quebrada Mariscal Castilla']);
+add('M','Rímac',I,['Flor de Amancaes-Horacio Zevallos']);
+add('M','Chaclacayo',I,['Quebrada Las Cumbres','Quebrada Los Cóndores']);add('M','Chaclacayo',U,['Quebrada Cusipata o San Bartolomé','Quebrada Huascarán','Quebrada El Cuadro']);add('M','Chaclacayo',G,['Quebrada Panorama, cerca de El Cuadro']);
+add('M',SJL,I,['Jicamarca, AA.HH. Los Portales','Cerro Canto Chico','Quebrada Media Luna','AA.HH. Nuevo Amanecer','AA.HH. Pedregal Alto']);
+add('M','Carabayllo',I,['Quebrada Progreso','Torre Blanca','Torre Blanca – Punchauca','Chocas','Quebrada Caballero','El Rosario-Caballero','Trapiche','Pampa Huarangal']);
+add('M','Comas',I,['Collique, 8va. y 7ma. zona']);
+// río|puente|distritos (vulnerabilidad alta salvo *)
+const P=`Chillón|Chillón|Los Olivos,Puente Piedra,Comas
+Chillón|Bethania 1|Los Olivos,Puente Piedra
+Chillón|Milton|Los Olivos,Puente Piedra
+Chillón|La Ensenada|Los Olivos,Puente Piedra
+Chillón|Cruz de Motupe|Puente Piedra,Comas
+Chillón|Tambo Río|Puente Piedra,Comas
+Chillón|Peatonal del Sol|${SMP},Puente Piedra
+Chillón|Nueva Esperanza|${SMP},Puente Piedra
+Chillón|Huatocay|Carabayllo
+Chillón|San Martín de la Integración|Carabayllo
+Chillón|Néstor Gambetta|Ventanilla,Callao
+Chillón|Víctor Raúl|Ventanilla,Callao
+Chillón|Osoynik|Carabayllo
+Chillón|Osoynik (ampliación)|Carabayllo
+Rímac|Caracol*|${LU}
+Rímac|Pablo Patrón|${LU}
+Rímac|del AA.HH. Canta Gallo|${LU}
+Rímac|Colgante Chosica|${LU}
+Rímac|Señor de los Milagros|${LU}
+Rímac|La Papelera|${LU}
+Rímac|Peatonal La Papelera|${LU}
+Rímac|La Cantuta|${LU}
+Rímac|Los Ángeles|Chaclacayo,${LU}
+Rímac|Javier Pérez de Cuéllar|Chaclacayo,${LU}
+Rímac|Pirámide del Sol|El Agustino,${SJL}
+Rímac|Histórico Bethania|El Agustino,${SJL}
+Rímac|Libertadores|El Agustino,${SJL}
+Rímac|San Roque|${LU},Ate
+Rímac|Huachipa|Ate,${LU}
+Rímac|Santa Clara|${LU},Ate
+Rímac|Carapongo|${LU},Ate
+Rímac|Ñaña|Chaclacayo,${LU}
+Rímac|Fernando Belaunde Terry|${SMP},${CL}
+Rímac|Dueñas|${LC},${SMP}
+Rímac|Caquetá|${LC},Rímac,${SMP}
+Rímac|Ricardo Palma|${LC},Rímac
+Rímac|Rímac – Néstor Gambetta|Callao
+Rímac|Elmer Faucett|${CL},Callao
+Lurín|Lurín, primera estructura|Lurín
+Lurín|Lurín, segunda estructura|Lurín
+Lurín|Privado (Kankay)|Cieneguilla
+Lurín|Chontay|Cieneguilla
+Lurín|Panquilma|Cieneguilla
+Lurín|Inca Moya|Cieneguilla
+Lurín|Cooperativa Bienestar Social|Cieneguilla,Pachacámac
+Lurín|Curvo Azul|Cieneguilla,Pachacámac
+Lurín|Peatonal Av. Luis Felipe de las Casas|Cieneguilla
+Lurín|Quebrada Verde|Pachacámac`.split('\n').map(l=>l.split('|'));
+for(const[r,p,ds]of P)for(const d of ds.split(','))by[d].R.push([`Puente ${p.replace('*','')}, río ${r}`,`CENEPRED, vulnerabilidad ${p.endsWith('*')?'muy alta':'alta'}`]);
+const A='ANA, según recorrido de El Comercio';
+by[SJL].R.push(['Sector Manuel Scorza-Campoy, río Rímac: erosión y deslizamiento',A]);by.Chaclacayo.R.push(['Entorno del puente Los Ángeles: erosión y posible socavación',A]);by[LU].R.push(['Entorno del puente Carapongo: inundación, aislamiento y socavación',A]);
+for(const n of[SMP,'Los Olivos','Comas','Carabayllo'])by[n].R.push(['Cauce del río Chillón: 21 puntos críticos repartidos entre San Martín de Porres, Los Olivos, Comas y Carabayllo, sin nombres publicados','ANA, julio de 2026']);
+by.Ventanilla.R.push(['Desembocadura del Chillón, cerca de la playa Márquez','ANA, julio de 2026']);
+by[SJL].L.push(['Eje del valle: el agua baja de las laderas hacia la parte sur y el Rímac, y puede quedar retenida en los puntos bajos del camino','Deducción por relieve, no es dato oficial'],['El ministro Marco Vinelli advirtió de una “cuenca ciega” en el distrito, es decir, una zona sin salida natural del agua','Midagri, según Infobae, 14 de diciembre de 2026']);
+const N={[LU]:'El Ingemmet cuenta aquí 32 zonas críticas en 2026.',Chaclacayo:'El Ingemmet cuenta aquí 12 zonas críticas en 2026.',[SJL]:'El Ingemmet cuenta aquí 8 zonas críticas en 2026; la lista con nombres disponible es la de 2020.','Punta Hermosa':'El ministro Marco Vinelli incluyó a Punta Hermosa entre los sectores que requieren atención; la fuente no nombra quebradas.','La Molina':'El plan de la UGEL 06 pide vigilar laderas por caída de material, sin nombrar quebradas.','Villa María del Triunfo':'Así figura en la tabla del Ingemmet.'};
+const pasos=['Av. Javier Prado – Vía Expresa','Av. Javier Prado Este – Av. José Gálvez Barrenechea','Av. Panamericana Norte – Av. San Juan de Dios','Av. Separadora Industrial / Juan Velasco Alvarado','Av. Universitaria – Av. Panamericana Norte','Av. Universitaria – Vía Expresa Línea Amarilla','Bajada Av. Malecón','Av. 28 de Julio – Av. Arequipa','Av. 28 de Julio – Vía Expresa','Av. Alfonso Ugarte – Av. Argentina','Av. Angamos Este / San Luis','Av. Benavides / Panamericana Sur','Av. Brasil / La Marina','Av. Brigadier Mateo Pumacahua – Panamericana Sur','Av. Javier Prado / Arequipa','Av. México – Vía Expresa','Av. Tingo María – Av. Venezuela','Néstor Gambetta – Aeropuerto','Óvalo Pachacútec (Real Plaza) – Av. 26 de Noviembre','Vía de Evitamiento – Av. Prolongación Tacna','Vía Nuevo Aeropuerto'];
+const src=[['CENEPRED, estudio de inundaciones en Lima y Callao 2026-2027','https://sigrid.cenepred.gob.pe/sigridv3/storage/biblioteca//23279_estudio-de-escenario-de-riesgo-por-inundaciones-en-lima-metropolitana-y-la-provincia-constitucional-del-callao-en-el-marco-del-fenomeno-el-nino-2026-2.pdf','población, puentes y pasos a desnivel. La calificación de puentes es preliminar y de campo, no estructural.'],['CENEPRED, escenarios por aviso meteorológico','https://sigrid.cenepred.gob.pe/sigridv3/escenarios','avisos que incluyen a Lima. Se renueva con cada aviso.'],['Ingemmet 2020, en El Comercio','https://elcomercio.pe/peru/huaicos-prevencion-quebradas-de-diez-distritos-tienen-poblaciones-asentadas-en-las-rutas-de-huaicos-lima-chosica-arequipa-noticia/','38 zonas críticas por huaico en diez distritos.'],['Ingemmet 2026, en Correo','https://diariocorreo.pe/peru/ingemmet-identifica-2186-zonas-criticas-en-peru-por-riesgo-de-huaicos-lluvias-e-inundaciones-noticia/','conteo de zonas críticas por distrito.'],['Ingemmet, en Perú21','https://peru21.pe/lima/las-quebradas-que-ponen-en-riesgo-chaclacayo-y-chosica/','quebradas de Chosica y Chaclacayo.'],['Plan de contingencia de la UGEL 06','https://ofimult.ugel06.gob.pe/archivos/resolucion-directoral-n-07940-2026-ugel06-1789396261.pdf','quebradas de Lima Este, con base en planes municipales.'],['ANA, río Chillón','https://peruconstruye.net/2026/07/30/ana-identifico-52-puntos-criticos-con-riesgo-de-inundacion-en-la-cuenca-del-rio-chillon/','puntos críticos por distrito.'],['ANA, río Rímac, en El Comercio','https://elcomercio.pe/lima/lima-enfrenta-el-nino-con-119-puntos-criticos-ante-multiples-peligros-17-estan-en-el-rio-rimac-apuesplan-noticia/','tres puntos con detalle.'],['Midagri, en Infobae','https://www.infobae.com/peru/2026/12/14/lima-en-alerta-por-lluvias-extremas-dos-millones-de-personas-podrian-quedar-expuestas-a-inundaciones-durante-el-verano-de-2027/','declaración sobre San Juan de Lurigancho y Punta Hermosa.']];
+let cur=SJL,f='';
+const ul=(a,e)=>a.length?`<ul>${a.map(([p,t])=>`<li>${p}<span class="t">${t}</span></li>`).join('')}</ul>`:`<p>${e}</p>`,nada='Sin punto identificado en las fuentes revisadas.',pl=(n,s)=>n?`${n} ${s}${n>1?'s':''}`:'Sin punto identificado';
+function show(n){cur=n;const d=by[n],s=d.x+d.a+d.m||1;$('dist').value=n;$('nom').textContent=n;
+$('gM').classList.toggle('off',!d.M.length);$('gR').classList.toggle('off',!d.R.length);$('gL').classList.toggle('off',!d.t);
+$('nM').textContent=pl(d.M.length,'punto');$('nL').textContent=d.t?nf(d.t)+' personas expuestas':'Sin manzanas expuestas';$('nR').textContent=pl(d.R.length,'punto');
+$('lead').textContent=d.x?`${nf(d.x)} personas viven en manzanas de riesgo muy alto, en ${nf(d.v)} viviendas.`:d.t?'El estudio no registra población en riesgo muy alto en este distrito.':'El estudio no identifica manzanas expuestas en este distrito.';
+$('bar').innerHTML=d.t?[['x','hot'],['a','hi'],['m','mid']].map(([k,c])=>`<i style="width:${d[k]/s*100}%;background:var(--${c})"></i>`).join(''):'';
+$('ni').innerHTML=[['Muy alto','x','hot'],['Alto','a','hi'],['Medio','m','mid']].map(([l,k,c])=>`<div><dt style="--c:var(--${c})">${l}</dt><dd>${nf(d[k])}</dd></div>`).join('');
+$('zM').innerHTML=`<h3>Laderas y quebradas</h3>${ul(d.M,nada)}${N[n]?`<p class="s">${N[n]}</p>`:''}<p class="do">Peligro: huaico y caída de rocas. Si escuchas un ruido fuerte cerro arriba o baja lodo, sal del cauce hacia un lado y hacia lo alto, nunca siguiendo la quebrada.</p>`;
+$('zL').innerHTML=`<h3>Parte baja y pistas</h3>${d.L.length?ul(d.L):''}<p>${d.t?'El CENEPRED ubica la exposición por manzana, pero el detalle de cuáles son está en un anexo que esta página todavía no incluye. En cualquier distrito, el agua se junta en las hondonadas de las pistas y en los pasos a desnivel.':'Sin manzanas expuestas en el estudio. Aun así, las hondonadas de las pistas pueden juntar agua.'}</p><p class="do">Peligro: aniego. No cruces a pie ni en auto un paso a desnivel con agua, y aléjate de postes y cables.</p>`;
+$('zR').innerHTML=`<h3>Ribera del río</h3>${ul(d.R,nada)}<p class="do">Peligro: desborde y socavación. No te acerques al cauce a mirar ni cruces puentes cuando el río esté crecido. Si vives en la orilla, evacúa apenas lo pida la autoridad.</p>`;
+try{localStorage.setItem('lluvia-d',n)}catch(e){}}
+function list(){const q=no($('q').value.trim()),o=D.filter(d=>(!f||d[f].length)&&(!q||no(d.n+' '+d.M.concat(d.R,d.L).map(p=>p[0]).join(' ')).includes(q))).sort((a,b)=>b.x-a.x||b.t-a.t),mx=115756;
+$('cnt').textContent=o.length?`${o.length} distrito${o.length>1?'s':''}`:'Ningún distrito o lugar coincide en las fuentes revisadas.';
+$('lista').innerHTML=o.map(d=>`<button data-n="${d.n}"><b>${d.n}</b><span>${nf(d.x)}</span><span class="w"><i style="width:${d.x/mx*100}%"></i></span><span class="t">${[d.M.length&&`Huaicos: ${d.M.length}`,d.R.length&&`Ribera: ${d.R.length}`].filter(Boolean).join(' · ')||(d.t?'Sin puntos de ladera o ribera identificados':'Sin exposición en el estudio')}</span></button>`).join('')}
+const go=n=>{show(n);try{history.replaceState(null,'','#'+by[n].id)}catch(e){}},vias=()=>{const q=no($('qp').value.trim());$('pasos').innerHTML=pasos.filter(p=>no(p).includes(q)).map(p=>`<li>${p}</li>`).join('')||'<li>Esa avenida no figura entre los 21.</li>'};
+$('rain').innerHTML=Array.from({length:46},(_,i)=>{const x=(i*97)%900,y=(i*53)%190;return`<path d="M${x} ${y}l-7 22"/>`}).join('');
+$('dist').innerHTML=[...D].sort((a,b)=>a.n.localeCompare(b.n,'es')).map(d=>`<option>${d.n}</option>`).join('');
+$('src').innerHTML=src.map(([a,u,t])=>`<li><a href="${u}">${a}</a>: ${t}</li>`).join('');
+const h=new Date(),hoy=h.getFullYear()*1e4+(h.getMonth()+1)*100+h.getDate(),nd=x=>+x.replaceAll('-',''),fd=x=>{const[a,m,d]=x.split('-');return`${+d} de ${['enero','febrero','marzo','abril','mayo','junio','julio','agosto','septiembre','octubre','noviembre','diciembre'][m-1]}`},es=x=>String(x).replace(/[&<>"']/g,c=>`&#${c.charCodeAt(0)};`),ur=u=>/^https:\/\//.test(u)?es(u):'#';
+const AV={"revisado": "2026-12-17", "aviso": {"numero": "520", "inicio": "2026-12-15", "fin": "2026-12-17", "mm": "0.5 a 4.5 mm", "texto": "Lluvia ligera y llovizna previstas para el jueves 17 en la costa central, con Lima Metropolitana incluida.", "fuente": {"url": "https://sigrid.cenepred.gob.pe/sigridv3/documento/23801/descargar", "medio": "CENEPRED, aviso 520"}}, "pronosticos": [{"titulo": "Javier Mora (Senamhi), 22 al 24 de diciembre", "mm": "5 a 8 mm", "texto": "En la ciudad, según el viento; más de 12 mm en Chosica, Chaclacayo y Matucana. Dijo que habrá un aviso más preciso.", "fuente": {"url": "https://andina.pe/agencia/noticia-senamhi-lluvias-12-milimetros-caeran-sobre-lima-antes-navidad-que-zonas-1103981.aspx", "medio": "Andina"}}, {"titulo": "Grinia Ávalos (Senamhi), 22 al 26 de diciembre", "mm": "Posibles lluvias fuertes", "texto": "Sin cifra para esos días y con margen de incertidumbre. Señaló 17 mm como umbral de preocupación para la capital.", "fuente": {"url": "https://www.infobae.com/peru/2026/12/17/que-dias-de-diciembre-podrian-registrarse-lluvias-fuertes-en-lima-senamhi-fijo-el-umbral-de-preocupacion/", "medio": "Infobae"}}], "resumen_pronostico": "voceros del Senamhi ven posibles lluvias del 22 al 26 de diciembre; uno estima de 5 a 8 mm en la ciudad. Aún no hay un aviso oficial para esas fechas.", "nota": "Los pronósticos dados a medios no son avisos oficiales y pueden cambiar. El pronóstico del aviso 522 (18 al 20 de diciembre) no da cifras para Lima."};
+const aviso=v=>{const a=v.aviso,vig=a&&nd(a.inicio)<=hoy&&hoy<=nd(a.fin),prox=a&&hoy<nd(a.inicio),al=nd(v.revisado)===hoy;
+$('est').textContent=vig?`Hay un aviso vigente que incluye a Lima, hasta el ${fd(a.fin)}.`:prox?`Hay un aviso que incluye a Lima desde el ${fd(a.inicio)}.`:al?'No se identificó un aviso vigente que incluya a Lima.':`El último aviso registrado aquí ya venció. Última revisión: ${fd(v.revisado)}. Confirma con el Senamhi si hay uno nuevo.`;
+const it=(t,m,x,f)=>`<div><h3>${es(t)}</h3><b class="n">${es(m)}</b><p>${es(x)} <a href="${ur(f.url)}">${es(f.medio)}</a></p></div>`;
+$('avs').innerHTML=(vig||prox?it(`Aviso ${a.numero} del Senamhi, del ${fd(a.inicio)} al ${fd(a.fin)}`,a.mm,a.texto,a.fuente):'')+(v.pronosticos||[]).map(p=>it(p.titulo,p.mm,p.texto,p.fuente)).join('');
+$('avn').textContent=`${v.nota||''} Revisado el ${fd(v.revisado)}.`};
+aviso(AV);fetch('aviso.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(v=>{if(v&&v.revisado)aviso(v)}).catch(()=>{});
+$('dist').onchange=e=>go(e.target.value);$('q').oninput=list;$('qp').oninput=vias;
+$('fil').onclick=e=>{const b=e.target.closest('button');if(!b)return;f=b.dataset.f;for(const x of $('fil').children)x.setAttribute('aria-pressed',x===b);list()};
+$('lista').onclick=e=>{const b=e.target.closest('button');if(b){go(b.dataset.n);$('nom').scrollIntoView({block:'start'})}};
+const fromHash=()=>D.find(d=>'#'+d.id===location.hash);addEventListener('hashchange',()=>{const d=fromHash();if(d)show(d.n)});
+let sv;try{sv=localStorage.getItem('lluvia-d')}catch(e){}
+const start=s=>{if(s.q)$('q').value=s.q;if(s.p)$('qp').value=s.p;show(fromHash()?.n||(by[s.d]?s.d:by[sv]?sv:SJL));if(s.f)$('fil').querySelector(`[data-f="${s.f}"]`)?.click();list();vias()},hot=window.claude?.hot;
+hot?.snapshot?.(()=>({d:cur,f,q:$('q').value,p:$('qp').value}));hot?.ready?hot.ready(s=>start(s||{})):start(hot?.data??{});
+}</script></body></html>

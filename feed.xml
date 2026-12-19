@@ -1,0 +1,192 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+ <channel>
+  <title>CAUDINOTICIAS en audio</title>
+  <link>https://pendexslayer29-droid.github.io/caudinoticias-audio/</link>
+  <atom:link href="https://pendexslayer29-droid.github.io/caudinoticias-audio/feed.xml" rel="self" type="application/rss+xml"/>
+  <language>es-pe</language>
+  <description>Boletín diario de noticias de fuentes abiertas: corrupción, seguridad y coyuntura nacional, para escuchar. SIMFA · Uso referencial.</description>
+  <itunes:author>SIMFA – Jorge Luis Jiménez Aguilar</itunes:author>
+  <itunes:image href="https://pendexslayer29-droid.github.io/caudinoticias-audio/portada.jpg"/>
+  <itunes:category text="News"><itunes:category text="Daily News"/></itunes:category>
+  <itunes:explicit>false</itunes:explicit>
+  <itunes:type>episodic</itunes:type>
+  <item>
+   <title>CAUDINOTICIAS – Sábado 19 de diciembre</title>
+   <description>0:00 Presentación
+0:26 Moquegua: Poder Judicial ratifica condena de 14 años de prisión contra Martín Vizcarra por los casos Lomas de Ilo y Hospital de Moquegua
+1:30 Anillo Vial Periférico: Contraloría cuestiona a ocho funcionarios de Ositrán por avalar experiencia presuntamente no válida del consorcio supervisor
+2:18 Asesor de la presidenta Fujimori no registra título profesional en la Sunedu ni ha presentado su declaración de intereses, según La República
+3:13 Ventanilla: dos jóvenes mueren tras ser atacados a balazos por sujetos en moto en la avenida La Playa
+3:58 Chiclayo: dirigente de transporte muere tras ser atacado a balazos frente a su vivienda; familia sospecha de extorsión
+4:53 Trujillo: arrojan explosivo contra la puerta de una tienda de ropa en la urbanización Chicago
+5:29 Ate: condenan a ocho suboficiales de la comisaría Vitarte por cobrar coimas a conductores en la Carretera Central; pierden el grado policial
+6:38 Gobierno publica la Ley MAPE: el Reinfo cierra el 31 de diciembre y se fijan penas de 5 a 8 años por minería ilegal
+7:43 Presidenta Fujimori convoca a un «gran encuentro por el Perú» contra la ilegalidad y advierte cárcel a mineros que sigan en la informalidad
+8:35 Huancavelica: Diresa eleva a al menos 20 los fallecidos por el deslizamiento en Ascensión; Mindef envía 42 militares
+9:23 Lluvias en Lima
+9:44 Hoy se conmemora · Un día como hoy
+9:54 Despedida</description>
+   <enclosure url="https://pendexslayer29-droid.github.io/caudinoticias-audio/audio/2026-12-19.mp3" length="4962477" type="audio/mpeg"/>
+   <guid isPermaLink="false">caudinoticias-2026-12-19</guid>
+   <pubDate>Sat, 19 Dec 2026 08:30:00 -0500</pubDate>
+   <itunes:duration>620</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>CAUDINOTICIAS – Viernes 18 de diciembre</title>
+   <description>0:00 Presentación
+0:26 Huánuco: juez debe resolver pedido para ampliar la prisión preventiva de cuatro policías investigados por cobros a alumnos
+1:33 Rímac: colectivero muere tras ser atacado a balazos en la Vía de Evitamiento; colegas reciben mensaje amenazante atribuido a «Los Emes»
+2:23 Lima y Callao: Dirincri detiene a 31 presuntos «prestacuentas» de redes de extorsión
+3:14 Cercado de Lima: detonan explosivo en la puerta de una óptica del jirón Rufino Torrico
+3:58 La Perla: disparan cinco veces contra una cebichería con comensales en la avenida Haya de la Torre
+4:41 Ventanilla: PNP captura a presunto integrante de «Los Babys de Inca Wasi» con dos artefactos explosivos
+5:26 San Martín de Porres: detonan explosivo frente a vivienda multifamiliar en Villa Génova
+6:05 Difunden video de bodycam de la intervención al diputado Heber López, que alude al ministro del Interior ante el policía
+6:50 Declaran estado de emergencia por 60 días en el distrito de Ascensión, Huancavelica, tras deslizamiento
+7:45 TC aclara que la PNP tiene a su cargo las acciones operativas en la investigación preliminar
+8:36 Martha Moyano juramenta como ministra de Desarrollo e Inclusión Social
+9:02 Perú y Corea firman acuerdos de industria naval en la Base Naval del Callao
+9:42 Huancavelica: sube a 19 el número de fallecidos por el deslizamiento en Ascensión; 13 siguen desaparecidos
+10:28 Lluvias en Lima
+10:48 El dólar
+10:59 Cortes programados de luz y agua
+12:06 Hoy se conmemora · Un día como hoy
+12:14 Despedida</description>
+   <enclosure url="https://pendexslayer29-droid.github.io/caudinoticias-audio/audio/2026-12-18.mp3" length="6068589" type="audio/mpeg"/>
+   <guid isPermaLink="false">caudinoticias-2026-12-18</guid>
+   <pubDate>Fri, 18 Dec 2026 08:30:00 -0500</pubDate>
+   <itunes:duration>758</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>CAUDINOTICIAS – Jueves 17 de diciembre</title>
+   <description>0:00 Presentación
+0:24 Arequipa: Contraloría advierte pagos a personal ausente en la descolmatación del río Chili
+1:15 Huánuco: Contraloría identifica a 17 presuntos responsables por licencias médicas sin verificar en la UGEL
+1:55 Pachacámac: conductor de la empresa Nuevo Perú muere tras ser atacado a balazos por un falso pasajero
+2:46 Candarave: sujetos armados maniatan a dos policías y se llevan armamento de la comisaría de Curibaya; un suboficial herido de bala
+3:34 San Martín de Porres: presidenta de comedor popular muere tras ser atacada a balazos en la puerta de su casa
+4:22 Rímac: adolescente de 15 años muere tras ser atacado a balazos en la avenida El Sol
+4:59 Celendín: operativo contra la minería ilegal deja ocho detenidos y ocho bocaminas destruidas en Sorocucho
+5:44 Trujillo: Terna detiene a tres presuntos vendedores de droga al menudeo en la avenida Pedro Muñiz
+6:21 La Esperanza: Divincri captura a tres presuntos integrantes de «Los Malditos del Hacha» investigados por la muerte de una enfermera en San Pedro de Lloc
+7:11 Chicama: lanzan bomba molotov contra vivienda de dirigente vecinal y dejan carta que exige S/ 50 mil
+7:49 JNJ destituye a la exfiscal de la Nación Delia Espinoza y a la fiscal superior Marita Barreto
+8:46 Huancayo: paro de transportistas contra el Plan Regulador de Rutas termina en enfrentamiento con la Policía
+9:34 Cenepred: más de 600,000 personas de Lima y Callao están en riesgo muy alto por lluvias intensas en el verano de 2027
+10:26 Hoy se conmemora · Un día como hoy
+10:39 Despedida</description>
+   <enclosure url="https://pendexslayer29-droid.github.io/caudinoticias-audio/audio/2026-12-17.mp3" length="5319213" type="audio/mpeg"/>
+   <guid isPermaLink="false">caudinoticias-2026-12-17</guid>
+   <pubDate>Thu, 17 Dec 2026 08:30:00 -0500</pubDate>
+   <itunes:duration>664</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>CAUDINOTICIAS – Miércoles 16 de diciembre</title>
+   <description>0:00 Presentación
+0:24 Tacna: condenan a 9 años y 4 meses de prisión a exmayor del Ejército por peculado doloso en el desvío de combustible militar
+1:36 Caso Interoceánica: Alejandro Toledo encara a la sala en la apelación de su condena de 20 años y 6 meses
+2:22 Arequipa: Contraloría advierte que la municipalidad provincial dejó perder la viabilidad de un proyecto de transportes de 4 millones 931 mil soles
+3:10 Virú: cuatro proyectos de la Municipalidad de Guadalupito por S/ 4 millones 902 mil 196 perdieron su viabilidad, advierte la Contraloría
+3:56 Capturan en Santiago de Chile a Óscar Cruz Basilio, presunto cabecilla de «Los Pulpos»
+4:40 Villa El Salvador: Divinrob detiene a tres presuntos integrantes de «Los Alaracos de Villa», vinculados a asaltos a buses
+5:24 La Perla: PNP detiene a alias «Búfalo», presunto «campana» en el ataque a balazos contra la pollería Crisolito
+6:12 San Miguel: cuatro sujetos en moto asaltan tienda de celulares cerca de Plaza San Miguel; dos clientes resultan heridos
+6:57 Rímac: hombre muere tras ser atacado a balazos por un sujeto en moto cerca de su vivienda
+7:39 Chiclayo: Divincri comisa unos 20 kilos de marihuana y detiene a tres presuntos integrantes de «Los Burrier de Lamba»
+8:23 Huancayo: dictan nueve meses de prisión preventiva a dos presuntos integrantes de «Los Malditos de Yanama» por pedir cupos a un taxista
+9:05 Declaran estado de emergencia en 904 distritos de 19 departamentos por peligro inminente ante déficit hídrico; el Mininter participa en la ejecución (D.S. N.° 158-2026-PCM)
+10:03 Congreso autoriza el ingreso de militares de EE. UU. con armas de guerra durante 2027 para entrenamiento con las FF. AA. y la PNP (R.L. N.° 32756)
+11:00 PCM crea un procedimiento excepcional de oficio para declarar y prorrogar estados de emergencia por impacto de daños (D.S. N.° 159-2026-PCM)
+11:50 Senamhi: el 16 y 17 de diciembre serían los días más lluviosos en Tumbes y Piura
+12:30 Senamhi: Lima podría llegar a 36 °C y registrar lluvias de unos 20 mm al inicio del verano
+13:07 El dólar
+13:28 Cortes programados de luz y agua
+14:27 Hoy se conmemora · Un día como hoy
+14:34 Despedida</description>
+   <enclosure url="https://pendexslayer29-droid.github.io/caudinoticias-audio/audio/2026-12-16.mp3" length="7190061" type="audio/mpeg"/>
+   <guid isPermaLink="false">caudinoticias-2026-12-16</guid>
+   <pubDate>Wed, 16 Dec 2026 08:30:00 -0500</pubDate>
+   <itunes:duration>898</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>CAUDINOTICIAS – Martes 15 de diciembre</title>
+   <description>0:00 Presentación
+0:26 Tacna: Fiscalía Anticorrupción ordena conducción compulsiva del gerente municipal de Ilabaya en el caso «Ventiladores y Monitores»
+1:25 Caso del suero de Alkofarma: denuncian ante la Fiscalía a seis funcionarios y a la jefa de Senares por compra con 12 lotes observados
+2:13 Andrés Hurtado habría pedido a su asistente no hablar ante la Fiscalía sobre sus cuentas, según investigación fiscal difundida por Panorama
+3:04 San Juan de Miraflores: chofer de combi de la empresa Simón Bolívar es baleado en la Panamericana Sur y conduce herido hasta Surco
+4:05 La Perla: disparan entre seis y diez veces contra pollería Crisolito y tres adultas mayores resultan heridas
+5:02 Interpol Lima: extraditan desde Argentina a alias «Loco Joe», presunto cabecilla de «Los Chimbotanos»
+6:06 Callao y Cajamarca: intervienen siete estaciones de telecomunicación ilegales cerca de los penales Sarita Colonia y Huacariz
+7:03 Gobierno cambia a los jefes policiales de Ayacucho y Junín tras la muerte de dos detenidos en dependencias policiales
+7:54 Peralta, Vela y Valer ocupan las tres vacantes a teniente general PNP, según el cuadro de mérito publicado en El Peruano (R.S. N.° 298-2026-IN)
+9:00 Los 21 coroneles que ocupan las vacantes a general PNP, según el cuadro de mérito publicado en El Peruano (R.S. N.° 299-2026-IN)
+10:24 Vacantes a general PNP: promociones 1994 a 1997 y médicos, según la resolución publicada en El Peruano
+11:36 Decreto Legislativo N.° 1757 permite al fiscal pedir registros de llamadas e IMEI a las operadoras sin autorización judicial previa en casos de extorsión, sicariato y secuestro
+12:54 Decreto Legislativo N.° 1756 endurece el Código de Responsabilidad Penal de Adolescentes y crea un programa de intervención reforzada para infracciones graves
+13:52 Ley MAPE: Minem anuncia que la ley que cierra el Reinfo se publicará "muy pronto" tras su aprobación en el Senado; mineros liberan vías en Ica, Arequipa y Lima
+14:50 Despedida</description>
+   <enclosure url="https://pendexslayer29-droid.github.io/caudinoticias-audio/audio/2026-12-15.mp3" length="7328109" type="audio/mpeg"/>
+   <guid isPermaLink="false">caudinoticias-2026-12-15</guid>
+   <pubDate>Tue, 15 Dec 2026 08:30:00 -0500</pubDate>
+   <itunes:duration>915</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>CAUDINOTICIAS – Lunes 14 de diciembre</title>
+   <description>0:00 Presentación
+0:27 Cuarto Poder: empresa de Yrma Guerrero obtuvo sin concurso obras del Gobierno Regional de Piura por cerca de 94 millones de soles pese a sanciones
+1:33 Cuarto Poder: 185 autoridades regionales y municipales electas tienen condenas penales, entre ellas por delitos contra la administración pública
+2:23 Panorama: denuncian ante la Fiscalía al diputado Adrián Alvarón por presunto mal manejo de S/ 1,4 millones del Colegio de Ingenieros de Áncash
+3:15 Punto Final: asesor de imagen de la presidenta Keiko Fujimori trabajó casi tres meses en Palacio sin contrato y luego recibió una orden de servicios de S/ 14 000
+4:03 Nombran jefe del Comando Conjunto al general Oswaldo Calle Talledo, investigado por el contrato de US$ 20,3 millones para reparar helicópteros
+4:55 Ancón: PNP captura a once presuntos integrantes de la presunta banda «Los Temibles del Norte»; incautan un revólver y aíslan un artefacto explosivo
+5:45 Los Olivos: ataque a balazos contra un grupo de presuntos barristas deja cinco heridos; reportan un detenido
+6:33 Pataz: Comando Unificado detiene a ocho personas por presunto robo agravado en el centro poblado Zarumilla e incauta 61 sacos de mineral aurífero
+7:17 Ate: sujeto con casco ingresa al patio de la empresa «La 60» y dispara contra los buses; tres unidades resultan impactadas
+8:04 Ate: PNP captura a Francisco Baca Pérez, con notificación roja de Interpol por presunto abuso sexual de una menor en Argentina
+8:46 Minería ilegal en el río Pachitea: Marina pide declarar en emergencia Puerto Inca y Curimaná
+9:33 Minsa declara emergencia sanitaria nacional por 90 días ante El Niño 2026-2027; la Sanidad de la PNP integra la ejecución del plan (D.S. N.° 021-2026-SA)
+10:38 Sunat refuerza el control de las exportaciones de oro: exige declarar metales finos y la planta de fundición o refinación (R.S. N.° 000235-2026/SUNAT)
+11:39 Decreto de Urgencia N.° 023-2026 otorga bono único de S/ 200 a conductores de mototaxis de Loreto, Ucayali y Madre de Dios
+12:20 El dólar
+12:41 Hoy se conmemora · Un día como hoy
+12:47 Despedida</description>
+   <enclosure url="https://pendexslayer29-droid.github.io/caudinoticias-audio/audio/2026-12-14.mp3" length="6344877" type="audio/mpeg"/>
+   <guid isPermaLink="false">caudinoticias-2026-12-14</guid>
+   <pubDate>Mon, 14 Dec 2026 08:30:00 -0500</pubDate>
+   <itunes:duration>793</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>CAUDINOTICIAS – Domingo 13 de diciembre (edición dominical)</title>
+   <description>0:00 Presentación
+0:25 Ferreñafe: Contraloría identifica presunto perjuicio de S/472 mil 234 por aumento de dietas de regidores; alcaldesa electa entre los comprendidos
+1:35 Poder Judicial dicta 18 meses de prisión preventiva contra David Tapullima y rechaza el pedido contra el rapero Pedro Mo, investigados por presunta afiliación a organización terrorista
+2:47 San Martín de Porres: taxista de 24 años y su pasajero mueren tras ser atacados a balazos cerca del óvalo Canta Callao; PNP halla más de 30 casquillos
+3:37 Callao: cuatro heridos, entre ellos una adolescente de 14 años, deja ataque a balazos a una cuadra de la comisaría Ciudadela Chalaca
+4:21 Ventanilla: sujeto dispara al aire dentro del mercado Unificados de Pachacútec y deja nota extorsiva firmada por «Gamora»
+5:04 Callao: Migraciones impide el ingreso de ecuatoriano investigado en su país por presunto homicidio y extorsión
+5:52 Lo más saltante de la semana
+7:10 La misión Gaia revela miles de posibles planetas fuera del sistema solar
+7:57 Alertan por robo de cuentas de WhatsApp con supuestos stickers con sonido
+8:54 Perú duplica sus medallas de oro en los Juegos Sudamericanos Escolares
+9:29 Último día de la feria navideña de Villa Rica en el Cercado de Lima
+10:08 ¿Sabías que…?
+10:23 El dólar en la semana
+10:42 Cortes programados de luz y agua
+10:59 Hoy se conmemora · Un día como hoy
+11:04 Despedida</description>
+   <enclosure url="https://pendexslayer29-droid.github.io/caudinoticias-audio/audio/2026-12-13.mp3" length="5512173" type="audio/mpeg"/>
+   <guid isPermaLink="false">caudinoticias-2026-12-13</guid>
+   <pubDate>Sun, 13 Dec 2026 08:30:00 -0500</pubDate>
+   <itunes:duration>688</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+ </channel>
+</rss>
